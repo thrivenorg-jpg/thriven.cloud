@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funding | Thriven</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Add Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome CDN -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <!--AOS Animation-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+    
+    <style>
+       :root {
+            --primary-blue: #5236FA;
+            --secondary-blue: #0b5ed7;
+            --light-blue: #e7f1ff;
+            --dark-blue: #052c65;
+            --accent-blue: #3d8bfd;
+            --dark-color: #293056;
+            --light-color: #f8f9fa;
+            --accent-color: #401DD7;
+             --primary-color: #5730F5;
+              --blue: #0d6efd; 
+  --red: #dc3545;
+  --gray: #6c757d;
+        }
+      
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #212529;
+            background-color: #fff;
+        }
+        
+      
+     
+       .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            /*position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;*/
+            width: 100vw;
+            //z-index: 1030;
+            transition: all 0.3s ease;
+            
+        }
+        
+        .navbar > .container {
+            max-width: 100%;
+            padding-right: 15px;
+            padding-left: 15px;
+            margin-right: auto;
+            margin-left: auto;
+            box-shadow: none;
+            
+        }
+        
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-brand {
+            /*font-family: 'Montserrat', sans-serif;
+            font-weight: 700;*/
+            font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ letter-spacing: 10px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+           // letter-spacing: -0.5px;
+            margin-right: 1rem;
+        }
+        
+        .nav-link {
+            color: var(--dark-color);
+            font-weight: 500;
+            margin: 0 0.5rem;
+            position: relative;
+            padding: 8px 0;
+            white-space: nowrap;
+             transition: all 0.3s ease;
+            //display: flex;
+            //justify-content: space-between;
+        }
+      
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            
+            /*background-color: var(--primary-color);*/
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after,
+        .nav-link.active:after {
+            //width: 100%;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background-color: white;
+                padding: 20px;
+                margin-left: -15px;
+                margin-right: -15px;
+                width: calc(100% + 30px);
+                height: calc(100vh - 56px) !important;
+                overflow-y: auto;
+               
+                border-radius: 0 0 10px 10px;
+                border-top:1px solid #f8f8f8;
+                box-shadow: none;/*0 5px 15px rgba(0, 0, 0, 0.1);*/
+                margin-top: 15px;
+            }
+            
+            .nav-item {
+                margin: 5px 0;
+            }
+            
+            .nav-link {
+                margin: 0;
+                white-space: normal;
+            }
+            }
+            @media (min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+  .navbar-nav .btn {
+    margin-top: 0;
+  }
+}
+.navbar-toggler {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+            padding: 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+            opacity: 0.3;
+        }
+        
+        .hero-title {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-subtitle {
+            font-weight: 300;
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .section-title {
+            color: var(--dark-blue);
+            font-weight: 700;
+            //margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+        .section-title::after {
+            content: '';
+         /*   position: absolute;
+            bottom: 0;
+            left: 0;*/
+            position: absolute;
+            border-radius:15px;
+            width: 60px;
+            height: 5px;
+         //  background: var(--primary-blue);
+            bottom: -8px;
+            left: 50%;
+            transform: translateX(-50%);
+          
+        }
+        
+        .about-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border: none;
+        }
+        
+        .about-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+        
+        .card-title {
+            color: var(--dark-blue);
+            font-weight: 600;
+           margin-bottom: 0;//1rem;
+        }
+        
+        .team-member {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+      
+        .cta-section {
+            background: transparent;//linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+           color: var(--dark-blue);
+            padding: 4rem 0;
+            border-radius: 10px;
+            margin-bottom:0;
+            //margin-top:0;
+        }
+        
+        .cta-title {
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+        
+      
+       .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+          .btn--primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+   @media (min-width: 992px) {
+    .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+             margin:0px 1rem;
+            font-weight: 500;
+        }
+}
+        
+        .btn-cta {
+           color: white;
+            background:  var(--primary-blue);//linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+            
+            transition: all 0.3s ease;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-cta:hover {
+            color: black !important;
+   background: white !important;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .btn-light {
+        color: var(--primary-blue);
+        padding: 0.75rem 2rem;
+        }
+         .footer {
+    background-color: var(--dark-color);
+    color: white;
+    padding: 80px 0 20px;
+    /* Add these 3 lines */
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    width: 100vw;
+}
+        
+        .footer-title {
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            font-size: 1.25rem;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--primary-color);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            display: block;
+            margin-bottom: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .footer-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+              text-decoration: none;
+        }
+          .social-icon a{
+           text-decoration: none;
+          }
+        .social-icon:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+             .footer {
+                padding: 50px 0 20px;
+            }
+            
+            .footer-col {
+                margin-bottom: 30px;
+            }
+        }
+        
+          .ftr{
+        display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(2, 1fr);
+  //padding:20px 0px;
+        
+        }
+        .Abtext{
+        color: rgba(255, 255, 255, 0.7);
+        }
+        @media (min-width: 900px) {
+            .ftr{
+         display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(4, 1fr);
+  
+        
+        }
+          .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+          //  margin-bottom: 10px;
+            transition: all 0.3s ease;
+              text-decoration: none;
+        }
+           
+            }
+        #gr{
+       margin-top:20px; 
+        }
+/* Control the grid gaps between categories */
+.about-card {
+    margin-bottom: 20px; /* space below each card on small screens */
+}
+
+.row {
+    margin-left: -10px;
+    margin-right: -10px;
+}
+
+.col-md-3,
+.col-6 {
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+/* Add consistent padding above and below the CTA section */
+.cta-section {
+    padding: 60px 20px; /* top-bottom 60px, left-right 20px */
+    background-color: transparent; /* optional: light background */
+}
+
+.cta-section h2,
+.cta-section p,
+.cta-section a {
+    margin-bottom: 20px;
+}
+/* Updated Nav Tabs Styling */
+.nav-tabs {
+    border-bottom: none !important;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    position: relative;
+}
+
+.nav-tabs .nav-link {
+    position: relative;
+    border: none;
+    color: #6c757d;
+    font-weight: 600;
+    border-radius: 0;
+    text-align: center;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    padding: 1rem 1.5rem;
+    margin: 0 0.5rem;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.nav-tabs .nav-link i {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.nav-tabs .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 3px;
+    background: var(--primary-blue);
+    transition: all 0.3s ease;
+    border-radius: 3px;
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--primary-blue);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--primary-blue);
+    background-color: transparent !important;
+}
+
+.nav-tabs .nav-link.active::after {
+    width: 100%;
+}
+
+/* Updated Funding Process Container */
+.funding-process {
+    background: var(--light-blue);//linear-gradient(135deg, #ffd7b5 0%, #ffb38a 100%);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    padding: 3rem;
+    width: 100%;
+    margin: 2rem auto;
+    position: relative;
+    overflow: hidden;
+        transition: background-color 0.3s ease;
+}
+
+
+
+/* When Status tab is active - change to white */
+#response-tab.active ~ .tab-content,
+#response-tab.active ~ .tab-content #response-tab-pane,
+.funding-process.status-active {
+    background-color: white;
+    //box-shadow: 0 0px 0px rgba(0,0,0,0.0);
+}
+
+/* When Submit tab is active - ensure light-blue */
+#submit-tab.active ~ .tab-content,
+#submit-tab.active ~ .tab-content #submit-tab-pane {
+    background-color: var(--light-blue);
+    
+}
+
+/* Responsive adjustments */
+@media (min-width: 1200px) {
+    .funding-process {
+        max-width: 1200px;
+    }
+}
+
+@media (max-width: 768px) {
+    .funding-process {
+        padding: 2rem 1.5rem;
+    }
+    
+    .nav-tabs .nav-link {
+        padding: 0.75rem 1rem;
+        font-size: 0.9rem;
+    }
+    
+    .nav-tabs .nav-link i {
+        font-size: 1.2rem;
+    }
+}
+
+
+.file-upload i {
+    color: var(--primary-blue);
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease;
+}
+
+.file-upload:hover i {
+    transform: translateY(-5px);
+}
+form .form-control {
+    padding: 0;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--dark-blue);
+}
+
+.form-control {
+    border-radius: 8px;
+    padding: 0;
+    margin-bottom: 1rem;
+    border: 1px solid #ced4da;
+}
+.file-upload {
+    border: 2px dashed var(--primary-blue);
+    padding: 2rem;
+    text-align: center;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 1rem;
+     background-color: var(--light-blue);
+}
+
+.file-upload:hover {
+    background-color: var(--light-blue);
+}
+
+
+.process-card {
+    background: rgba(255, 255, 255, 0.8);
+    border-radius: 12px;
+    padding: 1.75rem;
+    margin-bottom: 1.5rem;
+    border-left: 4px solid var(--primary-blue);
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.process-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.process-card h5 i {
+    color: var(--primary-blue);
+    margin-right: 0.75rem;
+}
+
+/* Form input enhancements */
+.form-control {
+    height: 3rem;
+    border-radius: 8px;
+    border: 1px solid rgba(0,0,0,0.1);
+    padding: 0 1rem;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.25rem rgba(82, 54, 250, 0.15);
+}
+
+textarea.form-control {
+    height: auto;
+    padding: 1rem;
+}
+
+    
+    .notification-box{
+    
+    background-color: var(--light-blue);
+    padding:15px;
+    border-radius:5px;
+    margin-bottom: 1rem;
+    }
+    
+.prg{
+
+
+ // background-color: var(--light-blue);
+padding-bottom: 0.7rem;
+
+}
+
+.alert{
+
+padding:1.5rem;
+}
+.grid-2-cols {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.5rem;
+}
+.scroll-text {
+white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+}
+.email-container {
+background-color: var(--light-blue);
+    display: grid;
+    grid-column: span 2;
+    border-radius: 5px;
+    padding:5px;
+    margin-top:1rem;
+         text-align: center;
+  
+}
+
+.email-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    color: inherit;
+    font-weight: 500;
+ 
+}
+  .my-5 {
+            color: var(--dark-blue);
+            //font-weight: 700;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+        
+     .my-5::after {
+            content: '';
+         /*   position: absolute;
+            bottom: 0;
+            left: 0;*/
+            position: absolute;
+            border-radius:15px;
+            width: 60px;
+            height: 5px;
+             background: var(--primary-blue);
+            bottom: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+          
+        }
+        
+           .form-control input{
+       height: 3rem;
+    
+        
+        }
+        
+        #fullName{
+     height: 3rem;
+           padding: 1rem;
+        }
+          #contact{
+     height: 3rem;
+           padding: 1rem;
+        }
+input[type="file"]::-webkit-file-upload-button {
+    height: 3.5rem;
+    padding:1rem;
+}
+ .fa-3x{
+ color: var(--primary-blue);
+ }
+.floating-btn {
+  /*position: fixed;
+  bottom: 60px;
+  right: 30px;
+  z-index: 1000;*/
+  border-radius: 30px;
+  background: linear-gradient(45deg, var(--primary-color), var(--primary-blue));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  margin: 2rem 0;
+//  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s;
+  text-decoration: none;
+  text-align: center;
+}
+
+.floating-btn .btn-text {
+  margin-left: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+.floating-btn.minimized {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  padding: 0;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  bottom: 60px;
+  right: 30px;
+  z-index: 1000;
+}
+
+.floating-btn.minimized .btn-text {
+  opacity: 0;
+  width: 0;
+ margin-left: 0;
+}
+
+.floating-btn.minimized .btn-text1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  
+    
+}
+
+.floating-btn:hover {
+  transform: translateY(-5px) scale(1.1);
+  color: white;
+}
+
+.floating-btn i {
+
+margin: 0;
+padding: 0;
+}
+.d-flex{
+
+padding: 1.5rem 0;
+}
+
+.action-buttonsx {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+
+
+           .password-toggle-container {
+            margin-top: 0.5rem;
+            margin-bottom: -0.5rem;
+        }
+           .form-icon {
+            position: absolute;
+            z-index: 2;
+            display: block;
+            width: 2.375rem;
+            height: 2.375rem;
+            line-height: 2.375rem;
+            text-align: center;
+            pointer-events: none;
+            color: #aaa;
+        }
+        .form-control-icon {
+            padding-left: 2.375rem;
+        }
+        .auth-tabs .nav-link {
+            color: #495057;
+            font-weight: 500;
+        }
+        .auth-tabs .nav-link.active {
+            color: var(--primary-blue);
+            background-color: transparent;
+           // border-bottom: 2px solid #0d6efd;
+        }
+        .auth-tabs .nav-link:not(.active) {
+          //  border-bottom: 1px solid #dee2e6;
+        }
+        .modal-header {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .modal-footer {
+            border-top: none;
+        }
+        .form-floating {
+            position: relative;
+        }
+        .form-floating label {
+            padding-left: 2.375rem;
+        }
+        .modal-top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 1rem 0.75rem; 
+    border-bottom: none; 
+    margin-bottom: 0.25rem; 
+}
+
+.modal-footer {
+    padding: 1rem;   
+    margin-bottom: 0.25rem;
+}
+        .help-button {
+            margin-top: 1rem;
+            text-align: center;
+        }
+        .secure-auth-icon {
+            font-size: 1.2rem;
+            color: #aaa;
+           // color: var(--primary-blue);
+        }
+        /* Sign In & Sign Up buttons */
+#signInForm .btn-primary,
+#signUpForm .btn-primary,
+
+#verificationModal .btn-primary {
+  background-color: var(--primary-blue);
+  border-color: var(--primary-blue);
+}
+
+#signInForm .btn-primary:hover,
+#signUpForm .btn-primary:hover,
+#verificationModal .btn-primary:hover {
+  background-color: #3f28d9; /* slightly darker for hover */
+  border-color: #3f28d9;
+}
+
+/* Forgot password link */
+#forgotPasswordLink {
+  color: var(--primary-blue);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+#forgotPasswordLink:hover {
+  text-decoration: underline;
+  color: #3f28d9;
+}
+
+
+.modal-footer small a {
+  color: var(--primary-blue);
+  text-decoration: none; 
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.modal-footer small a:hover {
+  color: #3f28d9; 
+  text-decoration: underline;
+}
+  .cnt{
+            color: #fff;
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+            width: 100%;
+        }
+
+        .cnt:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+        /* Balance spacing for last muted text */
+#verificationModal .balanced-text {
+  margin-top: 1rem;
+  margin-bottom: 0rem; /* ensures equal spacing above and below */
+  font-size: 0.9rem;
+}
+
+/* Resend verification link */
+#verificationModal .resend-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-weight: 500;
+  color: var(--primary-blue);
+  text-decoration: none;
+  transition: all 0.2s ease-in-out;
+}
+
+#verificationModal .resend-link:hover {
+  color: #0a58ca;
+  text-decoration: underline;
+}
+
+.custom-swal-html i {
+        color: var(--primary-blue) !important;
+    }
+
+    /* Style for Swal OK button */
+    .swal2-popup .btn-primary {
+        background-color: var(--primary-blue) !important;
+        color: #fff !important;
+        border: none;
+        padding: 0.5rem 1.2rem;
+        border-radius: 0.5rem;
+        font-weight: 500;
+    }
+    /* Modern Submission Cards Styling */
+/* Global Font */
+#responseDiv {
+    font-family: "Poppins", sans-serif;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 1.5rem 0;
+}
+
+/* Card */
+#responseDiv .card {
+    border: none;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+#responseDiv .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+#responseDiv .card-body {
+    padding: 1.5rem;
+}
+
+
+
+#responseDiv .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--dark-blue);
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: flex-start;   /* aligns first line of text with checkmark */
+  justify-content: space-between;
+  letter-spacing: -0.3px;
+  gap: 0.5rem;               /* spacing between text and checkmark */
+}
+
+#responseDiv .card-title span:first-child {
+  flex: 1;                  /* allow text to take space */
+  white-space: normal;       /* allow wrapping to new line */
+  word-break: break-word;    /* break long words if needed */
+}
+
+#responseDiv .card-title span:last-child {
+  flex-shrink: 0;            /* keep checkmark fixed */
+}
+#responseDiv .text-muted {
+    font-size: 0.85rem;
+    color: #6c757d !important;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+/* Card Text */
+#responseDiv .card-text {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-size: 0.95rem;
+    color: #495057;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+}
+
+#responseDiv .card-text strong {
+    color: var(--dark-blue);
+    font-weight: 600;
+}
+
+#responseDiv .card-text i {
+    flex-shrink: 0;
+    font-size: 1rem;
+    margin-right: 0.5rem;
+    color: var(--primary-blue);
+}
+
+/* Highlighted text */
+#responseDiv .scroll-text {
+    background: #f9fafb;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    border-left: 3px solid var(--primary-blue);
+    font-size: 0.9rem;
+    color: #333;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Notification box */
+#responseDiv .notification-box {
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    margin: 1rem 0;
+    background: linear-gradient(135deg, #f8f9fa 0%, #eef1f4 100%);
+    border-left: 4px solid var(--primary-blue);
+    font-weight: 500;
+    font-size: 0.92rem;
+}
+
+/* Badges */
+#responseDiv .badge {
+    font-size: 0.8rem;
+    padding: 0.4rem 0.7rem;
+    border-radius: 6px;
+    font-weight: 500;
+}
+
+#responseDiv .bg-success {
+    background: linear-gradient(135deg, #28a745 0%, #20c997 100%) !important;
+    color: #fff;
+}
+
+#responseDiv .bg-danger {
+    background: linear-gradient(135deg, #dc3545 0%, #fd7e14 100%) !important;
+    color: #fff;
+}
+
+/* Action Buttons */
+#responseDiv .grid-2-cols {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1rem;
+    flex-wrap: wrap;
+}
+
+#responseDiv .action-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.45rem 0.9rem;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+    color: #fff;
+    transition: all 0.25s ease;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+#responseDiv .action-btn i {
+    font-size: 1rem;
+}
+
+#responseDiv .action-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.12);
+    opacity: 0.95;
+}
+
+/* Email container */
+#responseDiv .email-container {
+    margin-top: 1rem;
+    padding: 0.9rem;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 10px;
+    border: 1px solid #e0e4e9;
+}
+
+#responseDiv .email-link {
+    color: var(--dark-blue);
+    text-decoration: none;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.25s ease;
+}
+
+#responseDiv .email-link:hover {
+    color: var(--primary-blue);
+}
+
+/* Status Animation */
+#responseDiv .card-title span:last-child i {
+    animation: pulse 2s infinite;
+    //color: var(--primary-blue);
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 0.8; }
+    50% { transform: scale(1.15); opacity: 1; }
+    100% { transform: scale(1); opacity: 0.8; }
+}
+
+
+/* Card wrapper */
+#responseDiv .custom-card {
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+  border: none;
+}
+
+/* Body */
+#responseDiv .card-body {
+  padding: 1rem 1.2rem;
+}
+
+/* Title */
+#responseDiv .custom-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: .4rem;
+}
+
+/* Subtitle */
+#responseDiv .custom-subtitle {
+  display: block;
+  margin-bottom: .8rem;
+}
+
+/* Generic row (icon + text) 
+#responseDiv .custom-row {
+  display: flex;
+  align-items: flex-start;
+  gap: .6rem;
+  margin-bottom: .6rem;
+  font-size: .92rem;
+}*/
+
+#responseDiv .custom-row {
+  display: flex;
+  align-items: flex-start; 
+  gap: 0.6rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.92rem;
+}
+
+#responseDiv .custom-row i {
+  flex-shrink: 0;          
+  width: 20px;             
+  text-align: center;
+  line-height: 1;          
+  margin-top: 4px;       
+  //color: #555;
+}
+
+/* Notification box */
+#responseDiv .notification-box {
+  margin: .8rem 0;
+  padding: .6rem .9rem;
+  border-left: 4px solid var(--primary-blue, #007bff);
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: .9rem;
+}
+
+/* Action buttons */
+#responseDiv .action-buttons {
+  display: flex;
+  gap: .5rem;
+  margin-top: .6rem;
+  flex-wrap: wrap;
+  
+}
+
+/* Read More link */
+#responseDiv .custom-link {
+  padding: 0;
+  font-size: .85rem;
+  text-decoration: none;
+  color: var(--primary-blue, #007bff);
+}
+#responseDiv .custom-link:hover {
+  text-decoration: underline;
+}
+/* Flex container */
+.action-buttons.full-width {
+  display: flex;
+  gap: .6rem;
+  margin-top: 1rem;
+  justify-content: space-between;
+}
+
+/* Base button styles */
+.action-buttons.full-width button {
+  flex: 1;
+  padding: .55rem 0.8rem;
+  border-radius: 999px; /* pill */
+  border: 1px solid var(--light-blue);
+  background: var(--light-color);
+  font-weight: 500;
+  font-size: .9rem;
+  color: var(--dark-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease-in-out;
+}
+.action-buttons.full-width button i {
+  margin-right: 6px;
+  font-size: 1rem;
+ // color: var(--secondary-blue);
+}
+
+/* Hover state */
+.action-buttons.full-width button:hover {
+  
+  transform: translateY(-2px);
+}
+
+/* Delete (accent red tone but still subtle) */
+.action-buttons.full-width .btn-outline-danger {
+  border-color: #f8d7da;
+  color: var(--red);
+  background: #fff;
+}
+.action-buttons.full-width .btn-outline-danger:hover {
+  background: #f8d7da;
+  color: #b02a37;
+}
+
+/* PDF */
+.action-buttons.full-width .btn-danger {
+  border-color: #fde2e2;
+  color: var(--red);
+  background: #fff;
+}
+.action-buttons.full-width .btn-danger:hover {
+  background: #fde2e2;
+  color: #a71d2a;
+}
+
+/* DOC */
+.action-buttons.full-width .btn-primary {
+  border-color: #e0e7ff;
+  color: var(--primary-blue);
+  background: #fff;
+}
+.action-buttons.full-width .btn-primary:hover {
+  background: #e7f1ff;
+  color: var(--accent-color);
+}
+#alertDiv{
+padding:1rem;
+
+}
+#signInLink {
+  color: #0d6efd;
+  font-weight: 600;
+  position: relative;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+#signInLink::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;
+  width: 100%;
+  height: 2px;
+  background: #0d6efd;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+#signInLink:hover {
+  color: #6610f2;
+}
+
+#signInLink:hover::after {
+  transform: scaleX(1);
+}
+
+.spinner {
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #5236FA;
+  border-radius: 50%;
+  width: 16px;
+  height: 16px;
+  animation: spin 0.6s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.form-check-label a{
+
+color:  var(--primary-blue);
+}
+
+#subMt:disabled {
+    background-color: #6c757d; /* gray background */
+    color: #fff;               /* text color */
+    cursor: not-allowed;       /* show "not-allowed" cursor */
+    opacity: 0.7;              /* slight transparency */
+}
+
+   </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">Thriven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">
+                            <i class="fas fa-home d-lg-none me-2"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-tag d-lg-none me-2"></i>Pricing
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/"><i class="fas fa-free-code-camp me-2"></i>Free Tier</a></li>
+                            <li><a class="dropdown-item" href="/exclusive.html"><i class="fas fa-star me-2"></i>Exclusive</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/refund_policy.html"><i class="fas fa-undo me-2"></i>Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-hand-holding-usd d-lg-none me-2"></i>Funding
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/funding.html"><i class="fas fa-comment-dollar me-2"></i>Request Funding</a></li>
+                            <li><a class="dropdown-item" href="/donate.html"><i class="fas fa-donate me-2"></i>Donate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact_us.html">
+                            <i class="fas fa-envelope d-lg-none me-2"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about_us.html">
+                            <i class="fas fa-info-circle d-lg-none me-2"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                        <a class="btn btn-outline-primary" href="/login.html">
+                            <i class="fas fa-sign-in-alt d-lg-none me-2"></i>Sign In
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+   <section class="hero-section">
+    <div class="container position-relative">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h1 class="hero-title">Funding Innovations</h1>
+                <p class="hero-subtitle">Submit your project for funding consideration. We support coding, electronics and innovative tech projects.</p>
+             <!--   <a href="#fundingTabs" class="btn btn-light btn-lg px-4 smooth-scroll">Apply for Funding Now</a>-->
+      
+                  <a href="#fundingTabs" class="btn btn-light btn-lg px-4 smooth-scroll">
+<i class="fas fa-coins me-2"></i> Apply for Funding Now
+</a>
+
+            </div>
+            
+        </div>
+    </div>
+</section>
+ <div class="container h-container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-left mb-4 mt-5">
+                   <h2 class="section-title">Supporting Innovation</h2>
+<p class="text-muted">
+ We treat every project with serious intent. Our goal is to support bold ideas, push boundaries and foster progress. 
+      Collaborations are guided by legal agreements, aiming to create a win-win environment for everyone involved. 
+      Our support may include funding, access to expert teams, cloud-based solutions and even hardware when needed.
+
+</p>
+
+               
+                 </div>
+            </div>
+            </div>
+            <!--<div class="container my-3">
+  <p class="text-muted text-left">
+    Please remember to check your project status periodically for updates and feedback.
+  </p>
+</div>-->
+
+    <!-- Funding Process Section -->
+    <div class="container funding-process">
+        <ul class="nav nav-tabs" id="fundingTabs" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="submit-tab" data-bs-toggle="tab" 
+                        data-bs-target="#submit-tab-pane" type="button" role="tab" 
+                        aria-controls="submit-tab-pane" aria-selected="true">
+                     <i class="fas fa-file-signature"></i> 
+                    Submit Project
+                </button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="response-tab" data-bs-toggle="tab" 
+                        data-bs-target="#response-tab-pane" type="button" role="tab" 
+                        aria-controls="response-tab-pane" aria-selected="false">
+                        <i class="fas fa-folder-open"></i> My Projects
+                </button>
+            </li>
+        </ul>
+
+        <div class="tab-content" id="fundingTabsContent">
+        
+            <!-- Submit Form Tab -->
+            <div class="tab-pane fade show active" id="submit-tab-pane" role="tabpanel" aria-labelledby="submit-tab">
+                <form id="fundingForm">
+                    <div class="row">
+                        <div class="col-md-6">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label for="contact" class="form-label">Email Address</label>
+                            <input type="text" class="form-control" id="contact" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="description" class="form-label">Project Description (Optional)</label>
+                        <textarea class="form-control" id="description" rows="4"></textarea>
+                    </div>
+
+                   <div class="file-upload">
+                        <input type="file" class="form-control" id="projectFile" 
+                               accept=".pdf,.doc,.docx" required>
+                               <i class="fas fa-cloud-upload-alt fa-3x"></i>
+                                      
+                        <p class="mt-2 text-muted">Drag and drop or click to upload project document<br>
+                        <small>(PDF or DOC/DOCX, max size 5MB)</small></p>
+                    </div>
+                    
+                     
+
+                    <div class="form-check mb-4">
+                        <input class="form-check-input" type="checkbox" id="collaboration">
+                        <label class="form-check-label" for="collaboration">
+                            Open to collaboration with Thriven team (Optional)
+                        </label>
+                    </div>
+
+                    <button id="subMt" type="submit" class="btn btn-cta w-100">Submit Project</button>
+                </form>
+            </div>
+
+            <!-- Response Tab -->
+            <div class="tab-pane fade" id="response-tab-pane" role="tabpanel" aria-labelledby="response-tab">
+                <div class="response-card">
+                      <div id="responseDiv">
+                   <div class="alert alert-warning d-flex align-items-center" role="alert" id="alertDiv">
+    <i class="fa fa-exclamation-triangle me-2"></i>
+    <div>
+      Please sign in to post or view your data.
+      <a href="#" onclick="authModal.show();" id="signInLink">Sign In</a>
+
+        </div>
+  </div>
+            </div>
+            </div>
+        </div>
+
+        <div class="process-steps mt-5">
+            <h3 class="section-title text-center mb-3" data-aos="fade-up" >Our Process</h3>
+            <div class="process-card">
+                <h5><i class="fas fa-check-circle me-2"></i>Verification Process</h5>
+                <p class="text-muted">All projects undergo plagiarism checks and originality verification by our expert team</p>
+            </div>
+            <div class="process-card">
+                <h5><i class="fas fa-comments me-2"></i>Feedback & Improvement</h5>
+                <p class="text-muted">We provide detailed feedback and improvement suggestions for qualified projects</p>
+            </div>
+            <div class="process-card">
+                <h5><i class="fas fa-chart-line me-2"></i>Progress Monitoring</h5>
+                <p class="text-muted">Regular progress checks ensure transparency and project success</p>
+            </div>
+        </div>
+    </div> 
+    </div>
+<!-- Auth Modal -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          
+            <div class="modal-top-header mt-0">
+                <div class="d-flex align-items-center">
+                    <i class="fas fa-lock secure-auth-icon me-2"></i>
+                   <span>Authentication Required</span>
+                </div>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            
+            <div class="modal-header pt-0">
+                <ul class="nav nav-tabs auth-tabs w-100" id="authTabs" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active" id="signin-tab" data-bs-toggle="tab" data-bs-target="#signin-tab-pane" type="button" role="tab" aria-controls="signin-tab-pane" aria-selected="true">Sign In</button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signup-tab-pane" type="button" role="tab" aria-controls="signup-tab-pane" aria-selected="false">Sign Up</button>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="modal-body">
+                <div class="tab-content" id="authTabsContent">
+                    <!-- Sign In Tab -->
+                    <div class="tab-pane fade show active" id="signin-tab-pane" role="tabpanel" aria-labelledby="signin-tab" tabindex="0">
+                        <form id="signInForm">
+                            <div class="form-floating mb-3">
+                                <span class="form-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                                        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+                                    </svg>
+                                </span>
+                                <input type="email" class="form-control form-control-icon" id="signInEmail" placeholder="name@example.com" required>
+                                <label for="signInEmail">Email address</label>
+                            </div>
+                            
+                            <div class="form-floating mb-3">
+                                <span class="form-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-lock" viewBox="0 0 16 16">
+                                        <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2zM5 8h6a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/>
+                                    </svg>
+                                </span>
+                                <input type="password" class="form-control form-control-icon" id="signInPassword" placeholder="Password" required>
+                                <label for="signInPassword">Password</label>
+                            </div>
+                            
+                            <div class="password-toggle-container form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="showSignInPassword">
+                                <label class="form-check-label" for="showSignInPassword">Show password</label>
+                            </div>
+                            
+                            <div class="d-grid gap-2 mb-3">
+                                <button id="signInBtn"  type="submit" class="btn btn-primary">Sign In</button>
+                            </div>
+                            
+                            <div class="text-center mb-2">
+                                <a href="#" id="forgotPasswordLink">Forgot password?</a>
+                            </div>
+                            
+                            <!-- Need Help Button -->
+                            <div class="help-button">
+                                <button type="button" class="btn btn-outline-secondary btn-sm" id="needHelpButton" onclick="help()">
+                                    <i class="fas fa-question-circle me-1"></i> Need help logging in?
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                    
+                    <!-- Sign Up Tab -->
+                    <div class="tab-pane fade" id="signup-tab-pane" role="tabpanel" aria-labelledby="signup-tab" tabindex="0">
+                        <form id="signUpForm">
+                            <div class="form-floating mb-3">
+                                <span class="form-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+                                        <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4Zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2Zm13 2.383-4.708 2.825L15 11.105V5.383Zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741ZM1 11.105l4.708-2.897L1 5.383v5.722Z"/>
+                                    </svg>
+                                </span>
+                                <input type="email" class="form-control form-control-icon" id="signUpEmail" placeholder="name@example.com" required>
+                                <label for="signUpEmail">Email address</label>
+                            </div>
+                            
+                            <div class="form-floating mb-3">
+                                <span class="form-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-lock" viewBox="0 0 16 16">
+                                        <path d="M8 1a2 2 0 0 1 2 2v4H6V3a2 2 0 0 1 2-2zm3 6V3a3 3 0 0 0-6 0v4a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2zM5 8h6a1 1 0 0 1 1 1v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/>
+                                    </svg>
+                                </span>
+                                <input type="password" class="form-control form-control-icon" id="signUpPassword" placeholder="Password" required>
+                                <label for="signUpPassword">Password</label>
+                            </div>
+                            
+                            <div class="password-toggle-container form-check mb-3">
+                                <input class="form-check-input" type="checkbox" id="showSignUpPassword">
+                                <label class="form-check-label" for="showSignUpPassword">Show password</label>
+                            </div>
+                            
+                            <div class="d-grid gap-2">
+                                <button id="signUpBtn" type="submit" class="btn btn-primary">Sign Up</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="modal-footer justify-content-center">
+  <small class="text-muted">
+    By continuing, you agree to our 
+    <a href="/terms_of_service.html" target="_blank">Terms of Service</a> and 
+    <a href="/privacy_policy.html" target="_blank">Privacy Policy</a>
+  </small>
+</div>
+        </div>
+    </div>
+</div>
+
+<!-- Verification Modal 
+<div class="modal fade" id="verificationModal" tabindex="-1" aria-labelledby="verificationModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="verificationModalLabel">Email Verification Required</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="text-center mb-4">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#fd7e14" class="bi bi-envelope-exclamation" viewBox="0 0 16 16">
+                        <path d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2H2Zm3.708 6.208L1 11.105V5.383l4.708 2.825ZM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2-7-4.2Z"/>
+                        <path d="M12.5 16a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm.5-5v1.5a.5.5 0 0 1-1 0V11a.5.5 0 0 1 1 0Zm0 3a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0Z"/>
+                    </svg>
+                </div>
+              <p>
+        A verification email has been sent to <strong id="verificationEmail"></strong>.  
+        Please check your inbox and verify your email address.  
+       <span class="text-primary" role="button" id="resendVerification">Resend verification</span>
+    </p>
+                <p class="text-muted">You can continue using the site while waiting for verification.</p>
+            </div>
+           <div class="modal-footer justify-content-center mt-0">
+    <button type="button" class="btn btn-primary cnt" data-bs-dismiss="modal">Verify Later</button>
+</div>
+        </div>
+    </div>
+</div>-->
+
+<div class="modal fade" id="verificationModal" tabindex="-1" aria-labelledby="verificationModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="verificationModalLabel">Email Verification Required</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-4 text-center">
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" fill="#fd7e14" class="bi bi-envelope-exclamation" viewBox="0 0 16 16">
+            <path d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2H2Zm3.708 6.208L1 11.105V5.383l4.708 2.825ZM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2-7-4.2Z"/>
+            <path d="M12.5 16a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Zm.5-5v1.5a.5.5 0 0 1-1 0V11a.5.5 0 0 1 1 0Zm0 3a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0Z"/>
+          </svg>
+        </div>
+        
+        <p class="mb-3">
+          A verification email has been sent to <strong id="verificationEmail"></strong>.  
+          Please check your inbox and verify your email address.  
+          <br>
+              <div class="mb-4 text-center">
+          <a href="#" id="resendVerification" class="resend-link">
+            <i class="fas fa-paper-plane me-1"></i> Resend verification
+          </a>
+            </div>
+        </p>
+
+        <p class="balanced-text text-muted my-0">
+          You can continue using the site while waiting for verification.
+        </p>
+      </div>
+
+      <div class="modal-footer justify-content-center mt-0">
+        <button type="button" class="btn btn-primary cnt" data-bs-dismiss="modal">Verify Later</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Help Modal -->
+<div class="modal fade" id="helpModal" tabindex="-1" aria-labelledby="helpModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="helpModalLabel">Need Help Logging In?</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>If you're having trouble accessing your account, please contact our support team:</p>
+                <div class="mb-3">
+                    <label for="helpEmail" class="form-label">Your Email Address</label>
+                    <input type="email" class="form-control" id="helpEmail" placeholder="name@example.com">
+                </div>
+                <div class="mb-3">
+                    <label for="helpMessage" class="form-label">Describe your issue</label>
+                    <textarea class="form-control" id="helpMessage" rows="3" placeholder="I'm having trouble with..."></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button type="button" class="btn btn-primary" id="sendHelpRequest">Send Request</button>
+            </div>
+        </div>
+    </div>
+</div>
+    <!-- CTA Section -->
+ 
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2 class="cta-title">Ready to Transform Your Idea into Reality?</h2>
+              <p class="mb-4">Turn your idea into reality with the right support and guidance every step of the way.</p>
+                <a href="#fundingTabs" class="btn btn-cta smooth-scroll"><i class="fas fa-file-signature"></i> Submit Your Project Now</a>
+           <!-- Add a container where user submissions will load -->
+    <div id="userSubmissions" class="mt-4"></div>
+    
+          </div>
+    </section>
+
+<!-- Floating Contact Button -->
+    <a href="/contact_us.html" class="floating-btn">
+
+  <i class="fas fa-comments"></i>
+   <span class="btn-text">Get in touch</span>
+    </a>
+    
+  <!-- Footer -->
+   <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="mb-0">
+                    <h5 class="footer-title">Thriven</h5>
+                    <p class="Abtext mb-0">
+                   We&apos;re excited to support innovative tech projects that bring new ideas to life! Our thorough review process ensures originality, integrity and compliance with industry standards. Submit your project to access funding, expert guidance, cloud solutions and cutting-edge hardware.
+                 </p>
+                    <div class="d-flex">
+                       <a href="https://www.facebook.com/profile.php?id=61575893152201&mibextid=ZbWKwL" class="social-icon me-2">
+  <i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://x.com/thrivencloud?t=luY0lAYKXzt26erDJUTn0A&s=09" class="social-icon me-2">
+  
+  <i class="fab fa-x-twitter"></i>
+</a>
+
+<a href="https://www.instagram.com/thriven.cloud/profilecard/?igsh=MWVzanI3Z2YwODEyeQ==" class="social-icon me-2">
+  <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/thriven-cloud-cs-988995362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon me-2">
+  <i class="fab fa-linkedin-in"></i>
+</a>   
+</div>
+                </div>
+                <section class="ftr">
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/about_us.html" class="footer-link">About Us</a></li>
+                        <li><a href="/contact_us.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="/community.html" class="footer-link">Community</a></li>
+                        <li><a href="/careers.html" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/terms_of_service.html" class="footer-link">Terms of Service</a></li>
+                        <li><a href="/privacy_policy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="/disclaimer.html" class="footer-link">Disclaimer</a></li>
+                        <!--<li><a href="#" class="footer-link">Cookie Policy</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Pricing</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="footer-link">Free Tier</a></li>
+                        <li><a href="/exclusive.html" class="footer-link">Exclusive</a></li>
+                        <li><a href="/enterprise.html" class="footer-link">Enterprise</a></li>
+                        <!--<li><a href="#" class="footer-link">Compare Plans</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Funding</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/funding.html" class="footer-link">Request Funding</a></li>
+                        <li><a href="/donate.html" class="footer-link">Donate</a></li>
+                        <li><a href="/partnership.html" class="footer-link">Partnership</a></li>
+                        <!--<li><a href="#" class="footer-link">Grants</a></li>-->
+                    </ul>
+                </div>
+            </div>
+             </section>
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2024 Thriven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+     <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script>
+        // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+          let minimizeButtonTimeout;
+
+  function minimizeButton() {
+    const floatingBtn = document.querySelector('.floating-btn');
+    floatingBtn.classList.add('minimized');
+  }
+
+  // Navbar scroll effect and floating button minimization
+  window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+
+    const floatingBtn = document.querySelector('.floating-btn');
+
+    if (window.scrollY > 100) {
+      floatingBtn.classList.add('minimized');
+    } else {
+      floatingBtn.classList.remove('minimized');
+      clearTimeout(minimizeButtonTimeout);
+      minimizeButtonTimeout = setTimeout(minimizeButton, 5000);
+    }
+  });
+
+  minimizeButtonTimeout = setTimeout(minimizeButton, 5000);
+
+  // Toggle menu button icon
+  document.querySelector('.navbar-toggler').addEventListener('click', function() {
+    const icon = this.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+    this.blur();
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', function(event) {
+    const navbarCollapse = document.querySelector('.navbar-collapse');
+    const navbarToggler = document.querySelector('.navbar-toggler');
+    if (window.innerWidth < 992 && !event.target.closest('.navbar-collapse') && !event.target.closest('.navbar-toggler') && navbarCollapse.classList.contains('show')) {
+      new bootstrap.Collapse(navbarCollapse).hide();
+      navbarToggler.querySelector('i').classList.replace('fa-times', 'fa-bars');
+    }
+  });
+
+  // Window resize handler
+  window.addEventListener('resize', function() {
+    if (window.innerWidth >= 992) {
+      const navbarCollapse = document.querySelector('.navbar-collapse');
+      if (navbarCollapse.classList.contains('show')) {
+        new bootstrap.Collapse(navbarCollapse).hide();
+      }
+    }
+  });
+  
+          
+            document.querySelectorAll('.smooth-scroll').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            target.scrollIntoView({
+                behavior: 'smooth',
+                block: 'start'
+            });
+        });
+    });
+    </script>
+    <!-- Firebase + Form Integration --><script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.0/mammoth.browser.min.js"></script><script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-app.js"></script><script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-auth.js"></script><script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-storage.js"></script><script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-firestore.js"></script><script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+
+<!-- Firebase + Form Integration -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.11.338/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.4.0/mammoth.browser.min.js"></script>
+<script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-auth.js"></script>
+<script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-storage.js"></script>
+<script src="https://www.gstatic.com/firebasejs/7.15.1/firebase-firestore.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="config2.js"></script>
+<script src="login2.js"></script>
+<script src="userSession.js"></script>
+<script src="dashboardCore.js"></script>
+<script src="apiService.js"></script>
+<script src="dataStore.js"></script>
+<script src="uiRenderer.js"></script>
+<script src="eventBinder.js"></script>
+<script src="formValidator.js"></script>
+<script src="notificationCenter.js"></script>
+<script src="router.js"></script>
+<script src="config.js"></script>
+<script src="xfunds.js"></script>
+<script src="stateManager.js"></script>
+<script src="themeSwitcher.js"></script>
+<script src="permissionGate.js"></script>
+<script src="errorLogger.js"></script>
+<script src="analyticsTracker.js"></script>
+<script src="cacheLayer.js"></script>
+<script src="utilsHelper.js"></script>
+<script src="initApp.js"></script>
+
+
+</body>
+</html>

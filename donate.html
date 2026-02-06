@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate | Thriven</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+<script 
+  src="https://www.paypal.com/sdk/js?client-id=BAAvbOQ7_8cQOcsQEo2set2biSXdNuMysz3q-Y2pEhZFWv8KGUdLgYokpqztoGrQ-FNW63hrBV6cDseMYg&components=hosted-buttons&disable-funding=venmo&currency=USD">
+</script>
+    <style>
+        :root {
+            --primary-blue: #5236fa;
+            --secondary-blue: #0b5ed7;
+            --light-blue: #e7f1ff;
+            --dark-blue: #052c65;
+            --accent-blue: #3d8bfd;
+            --dark-color: #293056;
+            --light-color: #f8f9fa;
+            --accent-color: #401DD7;
+            --primary-color: #5730F5;
+            --gradient-start: #5236FA;
+            --gradient-end: #3d8bfd;
+            --light: #f8f9fa;
+            --primary: #4361ee;
+            --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #212529;
+            background-color: #f8f9fa;
+            line-height: 1.6;
+           
+        }
+        
+        .navbar-brand {
+            font-family: "Boldonse", system-ui;
+            font-weight: 400;
+            font-style: normal;
+            letter-spacing: 10px;
+            color: white;
+            font-size: 1.5rem;
+            margin-right: 1rem;
+        }
+
+        .hero-section {
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+  color: white;
+  //padding-bottom: 7rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  right: -50%;
+  width: 100%;
+  height: 150%;
+  background: rgba(255, 255, 255, 0.05);
+  transform: rotate(30deg);
+  pointer-events: none;
+  opacity:0.8;
+}
+
+/* spacing utility for hero content */
+.hero-content {
+  margin-top: 7rem;
+  margin-bottom: 7rem;
+}
+        .hero-title {
+            font-weight: 700;
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        .donation-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            
+        }
+        
+        .donation-item {
+            border-left: 4px solid var(--primary-blue);
+            padding: 1.5rem;
+            margin-bottom: 1rem;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+        
+        .donation-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .donation-amount {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+        
+        .donation-date {
+            font-size: 0.9rem;
+            color: #6c757d;
+        }
+        
+        .paypal-button-container {
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 2rem;
+            text-align: center;
+            border: 2px dashed #dee2e6;
+        }
+        
+        /* Sleek Modern Tabs */
+        .donation-tabs {
+            border: none;
+            gap: 1rem;
+        }
+
+        .donation-nav-link {
+            background: transparent;
+            border: none;
+            font-weight: 500;
+            color: var(--dark-color);
+            padding: 0.75rem 1.5rem;
+            border-radius: 30px;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            box-shadow: inset 0 0 0 2px transparent;
+        }
+
+        .donation-nav-link:hover {
+            background: var(--light-blue);
+            color: var(--primary-blue);
+        }
+
+        .donation-nav-link.active {
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            color: #fff;
+            font-weight: 600;
+            box-shadow: var(--card-shadow);
+        }
+        
+        .section-title {
+            color: var(--dark-blue);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            text-align: center;
+        }
+ 
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90px;
+            height: 5px;
+            background: linear-gradient(90deg, #7b61ff, #6bd0ff, #5236fa);
+            border-radius: 15px;
+        }
+        
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--primary-blue);
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-icon:hover {
+            background-color: var(--secondary-blue);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .impact-stats {
+            background: linear-gradient(135deg, var(--gradient-start), var(--gradient-end));
+            color: white;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            margin: 2rem 0;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+        }
+        
+        .stat-label {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+         .userBtn2{
+      height: 30px;
+      width: 30px;
+      color: white;//var(--primary-color);
+       background-color: transparent;
+       border: 2px solid white;
+      }
+     
+
+  .quick-donate-btn {
+    color: #fff !important;
+    border: 2px solid #fff !important;
+    border-radius: 50px !important; /* very rounded */
+    padding: 0.6rem 1.5rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    background: transparent;
+  }
+
+  .quick-donate-btn:hover {
+    background: #fff !important;
+    color: #000 !important;
+    text-decoration: none;
+  }
+/* Reset PayPal button container */
+#paypal-container-R889RJX8CVNTN,
+#paypal-container-R889RJX8CVNTN > div {
+    margin: 0 auto !important;   /* center horizontally */
+    float: none !important;      /* remove any float */
+    display: table !important;   /* shrink to content width for centering */
+    text-align: center !important;
+    width: auto !important;      /* let PayPal button define its width */
+}
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <div class="hero-section text-center">
+        <div class="container">
+            <!-- Navbar brand + user button -->
+            <div class="d-flex justify-content-between mt-3">
+                <h1 class="navbar-brand">Thriven</h1>
+                <button class="btn user rounded-circle d-flex align-items-center justify-content-center ms-2 userBtn2" 
+                        onclick="showAccountInfoInModal()">
+                    <i class="fas fa-user"></i>
+                </button>
+            </div>
+
+            <!-- Hero content block -->
+            <div class="hero-content my-7">
+                <h1 class="hero-title">Support Our Mission</h1>
+                <p class="hero-subtitle">
+                   Your generous donations empower us to serve the community and create a meaningful impact in the lives of many.
+                    </p>
+                 <div class="text-center mt-4 py-2">
+  <a href="https://www.paypal.com/donate/?hosted_button_id=AKYNDQFYM6WCU" 
+   target="_blank" 
+   class="btn quick-donate-btn">
+  <i class="fas fa-heart me-2"></i> Quick Donation
+</a>
+</div>
+                <div class="d-none justify-content-center mt-4">
+                    <a href="https://www.facebook.com/profile.php?id=61575893152201&mibextid=ZbWKwL" class="social-icon me-2">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://x.com/thrivencloud?t=luY0lAYKXzt26erDJUTn0A&s=09" class="social-icon me-2">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="https://www.instagram.com/thriven.cloud/profilecard/?igsh=MWVzanI3Z2YwODEyeQ==" class="social-icon me-2">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/thriven-cloud-cs-988995362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon me-2">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>   
+                </div>
+            </div>
+        </div>
+    </div>
+ 
+    <!-- Impact Stats -->
+    <div class="container d-none">
+        <div class="impact-stats">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="stat-number" id="totalDonors">0</div>
+                    <div class="stat-label">Generous Donors</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-number" id="totalAmount">$0</div>
+                    <div class="stat-label">Total Raised</div>
+                </div>
+                <div class="col-md-4">
+                    <div class="stat-number" id="recentDonations">0</div>
+                    <div class="stat-label">This Month</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+   <!-- Main Content -->
+<div class="container my-5">
+  <div class="row">
+    <div class="col-lg-12">
+      <!-- Donation Tabs -->
+      <ul class="nav nav-pills donation-tabs mb-4 justify-content-center" id="donationTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="donation-nav-link active" id="donate-tab" data-bs-toggle="tab" 
+                  data-bs-target="#donate" type="button" role="tab" aria-controls="donate" aria-selected="true">
+            <i class="bi bi-heart me-2"></i>Donate
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="donation-nav-link" id="mydonations-tab" data-bs-toggle="tab" 
+                  data-bs-target="#mydonations" type="button" role="tab" aria-controls="mydonations" aria-selected="false">
+            <i class="bi bi-clock-history me-2"></i>My Donations
+          </button>
+        </li>
+      </ul>
+
+      <!-- Tab Content -->
+      <div class="tab-content" id="donationTabContent">
+        
+        <!-- Donate Tab -->
+        <div class="tab-pane fade show active" id="donate" role="tabpanel" aria-labelledby="donate-tab">
+          <div class="donation-card text-center">
+            <h3 class="section-title mb-4">Complete Your Donation</h3>
+            <p class="text-muted mb-3">Your payment is secure and encrypted</p>
+            
+            <!-- PayPal Button Container -->
+            
+           <div  id="paypal-container-R889RJX8CVNTN"></div>
+
+             <small class="text-muted mt-3 d-block">
+              By donating, you agree to our 
+              <a href="/terms_of_service.html">Terms of Service</a> and 
+              <a href="/privacy_policy.html">Privacy Policy</a>.
+            </small>
+          </div>
+        </div>
+
+        <!-- My Donations Tab -->
+        <div class="tab-pane fade" id="mydonations" role="tabpanel" aria-labelledby="mydonations-tab">
+          <div class="donation-card">
+            <div class="text-center mb-4">
+              <h3 class="section-title">Your Donation History</h3>
+              <button class="btn btn-outline-primary d-none" onclick="loadUserDonations()">
+                <i class="bi bi-arrow-clockwise me-2"></i>Refresh
+              </button>
+            </div>
+            
+            <div class="donation-list" id="userDonationList">
+              <div class="text-center py-4">
+                <div class="spinner-border text-primary" role="status"></div>
+                <p class="mt-2">Loading your donations...</p>
+              </div>
+            </div>
+            
+            <div class="text-center mt-4">
+              <p class="text-muted">Thank you for your generous support!</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+ <div class="modal fade" id="loginPopup" tabindex="-1" aria-labelledby="loginPopupLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      
+      <!-- Header -->
+      <div class="modal-header">
+        <h5 class="modal-title" id="loginPopupLabel">
+          <i class="fa-solid fa-lock me-2"></i> Sign In
+        </h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      
+      <!-- Body -->
+      <div class="modal-body">
+        <div class="mb-3">
+          <label for="loginEmail" class="form-label">Email Address <span class="text-danger">*</span></label>
+          <input type="email" class="form-control" id="loginEmail" placeholder="name@example.com">
+        </div>
+        
+        <div class="mb-3">
+          <label for="loginPassword" class="form-label">Password <span class="text-danger">*</span></label>
+          <div class="input-group">
+            <input type="password" class="form-control" id="loginPassword" placeholder="Password">
+            <button class="btn btn-outline-secondary" type="button" onclick="togglePassword()">
+              <i class="bi bi-eye"></i>
+            </button>
+          </div>
+        </div>
+        
+        <div class="mb-3 form-check">
+          <input type="checkbox" class="form-check-input" id="rememberMe">
+          <label class="form-check-label" for="rememberMe">Remember me</label>
+        </div>
+        
+        <!-- Login button with same spacing as inputs -->
+        <div class="mb-3">
+          <button id="signInButton" type="button" class="btn btn-primary w-100" onclick="handleLogin()">Sign In</button>
+        </div>
+        
+        <!-- Links -->
+        <div class="text-center">
+          <a href="#" class="d-block text-primary-two mb-2" onclick="resetPassword()">Forgot Password?</a>
+          <p class="mb-0">
+            Don’t have an account? 
+            <a href="/login.html" class="text-primary-two fw-semibold">Sign up here</a>
+          </p>
+        </div>
+      </div>
+      
+    </div>
+  </div>
+</div>
+    <section class="support-section py-5 text-center" style="background: #f8fafc;">
+  <div class="container">
+    <h3 class="mb-3">Need Help?</h3>
+    <p class="text-muted mb-4">
+      Our team is here to assist you. Reach out anytime for support, questions or feedback.
+    </p>
+    <a href="mailto:thriven.org@gmail.com" class="btn btn-outline-primary px-4 py-2 rounded-pill">
+      <i class="fas fa-envelope me-2"></i> Email Support
+    </a>
+    
+  </div>
+</section>
+<div class="container my-4 d-none">
+  <h3 class="mb-3">Test Donation Form</h3>
+  <form id="donationForm">
+    <div class="mb-3">
+      <label for="userEmail" class="form-label">User Email</label>
+      <input type="email" class="form-control" id="userEmail" required>
+    </div>
+    <div class="mb-3">
+      <label for="donatedAmount" class="form-label">Donation Amount (USD)</label>
+      <input type="number" class="form-control" id="donatedAmount" min="1" required>
+    </div>
+    <div class="mb-3">
+      <label for="paymentId" class="form-label">Payment ID</label>
+      <input type="text" class="form-control" id="paymentId" placeholder="test123" required>
+    </div>
+    <div class="mb-3">
+      <label for="status" class="form-label">Status</label>
+      <select class="form-select" id="status" required>
+        <option value="completed">Completed</option>
+        <option value="pending">Pending</option>
+        <option value="failed">Failed</option>
+      </select>
+    </div>
+    <button type="submit" class="btn btn-primary">Save Donation</button>
+  </form>
+
+  <!-- Display results -->
+  <div id="formMessage" class="mt-3"></div>
+</div>
+
+
+<section class="contact-legal mb-5" style="
+  background-color: #f8fafc;
+  color: #374151;
+  padding: 0rem 1rem;
+  text-align: center;
+  //font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  max-width: 500px;
+  margin: 0rem auto 0;
+  border-radius: 10px;
+  //border: 1px solid #e5e7eb;
+">
+<p><strong>Thank you for supporting Us.</strong><br>
+  Every donation helps us continue building solutions that make a difference.</p>
+
+  <p>&copy; Thriven.cloud 2025. All rights reserved.</p>
+  
+</section>
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Firebase App -->
+    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
+    <!-- Firebase Firestore -->
+    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore-compat.js"></script>
+    <!-- Firebase Auth -->
+    <script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-auth-compat.js"></script>
+    
+    <!-- PayPal SDK -->
+    <script src="https://www.paypal.com/sdk/js?client-id=YOUR_CLIENT_ID&currency=USD"></script>
+<script>
+  paypal.HostedButtons({
+    hostedButtonId: "R889RJX8CVNTN",
+  }).render("#paypal-container-R889RJX8CVNTN")
+</script>
+   
+        <script src="config2.js"></script>
+<script src="login2.js"></script>
+<script src="authHandler.js"></script>
+<script src="userSession.js"></script>
+<script src="dashboardCore.js"></script>
+<script src="apiService.js"></script>
+<script src="dataStore.js"></script>
+<script src="uiRenderer.js"></script>
+<script src="eventBinder.js"></script>
+<script src="formValidator.js"></script>
+<script src="notificationCenter.js"></script>
+<script src="config.js"></script>
+<script src="donations.js"></script>
+<script src="donations2.js"></script>
+<script src="donations3.js"></script>
+<script src="router.js"></script>
+<script src="stateManager.js"></script>
+<script src="themeSwitcher.js"></script>
+<script src="permissionGate.js"></script>
+<script src="errorLogger.js"></script>
+<script src="analyticsTracker.js"></script>
+<script src="cacheLayer.js"></script>
+<script src="utilsHelper.js"></script>
+<script src="initApp.js"></script>  
+
+</body>
+</html>

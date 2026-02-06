@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy | Thriven</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #5236FA;
+            --secondary-blue: #0b5ed7;
+            --light-blue: #e7f1ff;
+            --dark-blue: #052c65;
+            --accent-blue: #3d8bfd;
+            --dark-color: #293056;
+            --light-color: #f8f9fa;
+            --accent-color: #401DD7;
+            --primary-color: #5730F5;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #212529;
+            background-color: #f8f9fa;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-family: "Boldonse", system-ui;
+            font-weight: 400;
+            letter-spacing: 10px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .navbar-nav {
+            align-items:left;// center;
+        }
+
+        .nav-link {
+            color: var(--dark-color);
+            font-weight: 500;
+            margin: 0 0.5rem;
+            padding: 8px 0;
+            transition: all 0.3s ease;
+        }
+
+        /* Login Button Styles */
+         .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+        
+   @media (min-width: 992px) {
+    .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+             margin:0px 1rem;
+            font-weight: 500;
+        }
+}
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+            padding: 1rem 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-title {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+       .section-title {
+            color: var(--dark-blue);
+              font-weight: 600;
+              display: flex;
+        justify-content: space-between;
+        align-items: center;
+        //    font-weight: 700;
+           // margin-bottom: 2rem;
+            position: relative;
+            //padding-bottom: 0.5rem;
+        }
+        
+        
+    
+        .section-title[aria-expanded="true"] #toggle-icon::before {
+  content: "\f077"; /* fa-chevron-up */
+}
+
+.section-title[aria-expanded="false"] #toggle-icon::before {
+  content: "\f078"; /* fa-chevron-down */
+}
+
+        .about-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+       
+        /* Responsive Adjustments */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                 background-color: white;
+                padding: 20px;
+                margin-left: -15px;
+                margin-right: -15px;
+                width: calc(100% + 30px);
+                height: calc(100vh - 56px) !important;
+                overflow-y: auto;
+               
+                border-radius: 0 0 10px 10px;
+                border-top:1px solid #f8f8f8;
+                box-shadow: none;/*0 5px 15px rgba(0, 0, 0, 0.1);*/
+                margin-top: 15px;
+            }
+            
+            .nav-link {
+                margin: 5px 0;
+            }
+        }
+        @media (min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+  .navbar-nav .btn {
+    margin-top: 0;
+  }
+}
+.navbar-toggler {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+        .privacy-hero {
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .helem {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: white;
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+
+        .o-pay {
+            font-size: 1.1rem;
+            color: white;//var(--dark-color);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .blc {
+            display: block;
+            margin-top: 1rem;
+            color: #f8f8f8;
+        }
+
+        .t-c {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin: 2rem auto;
+            max-width: 800px;
+        }
+
+        .t-c details {
+            //border-bottom: 1px solid #eee;
+            padding: 1rem 0;
+        }
+
+        .t-c summary {
+            cursor: pointer;
+            list-style: none;
+            padding: 0.5rem 0;
+        }
+
+        .t-c summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .t-c svg {
+            transition: transform 0.3s ease;
+            margin-left: 10px;
+        }
+
+        .t-c[open] svg {
+            transform: rotate(180deg);
+        }
+
+        .contents2 a {
+            display: block;
+            padding: 0.8rem 0;
+            color: var(--dark-color);
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+
+        .contents2 a:hover {
+            color: var(--primary-blue);
+            padding-left: 10px;
+        }
+
+        .terms-text {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .terms-text h2 {
+      font-weight: 600;
+            color: var(--dark-blue);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-blue);
+        }
+
+        .terms-text p {
+            line-height: 1.7;
+            color: var(--dark-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .terms-text ul {
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .terms-text li {
+            margin-bottom: 0.8rem;
+        }
+
+        .legal-icon {
+            font-size: 3rem;
+            color: #f8f8f8;//var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+   
+/* Footer */
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 80px 0 20px;
+        }
+        
+        .footer-title {
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            font-size: 1.25rem;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--primary-color);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            display: block;
+            margin-bottom: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .footer-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+          .social-icon a{
+           text-decoration: none;
+          }
+        .social-icon:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+           
+            
+             .footer {
+                padding: 50px 0 20px;
+            }
+            
+            .footer-col {
+                margin-bottom: 30px;
+            }
+        }
+        
+          .ftr{
+        display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(2, 1fr);
+  //padding:20px 0px;
+        
+        }
+        .Abtext{
+        color: rgba(255, 255, 255, 0.7);
+        }
+        @media (min-width: 900px) {
+            .ftr{
+         display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(4, 1fr);
+  
+        
+        }
+            .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            //margin-bottom: 10px;
+        }
+           
+            }
+        #gr{
+       margin-top:20px; 
+        }
+         .cta-section {
+            background: transparent;//linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+           color: var(--dark-blue);
+            padding: 4rem 0;
+            border-radius: 10px;
+            margin-bottom:0;
+            //margin-top:0;
+        }
+        
+        .cta-title {
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+     
+        
+        .btn-cta {
+           color: #f8f8f8;//var(--primary-color);
+            border-color: var(--primary-color);
+              background-color: var(--primary-color);
+            transition: all 0.3s ease;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .co-p{
+        
+        color: white !important;
+        }
+       
+        .spn{
+        color: red;
+        font-weight: bold;
+        }
+        .d-flex{
+
+padding: 1.5rem 0;
+}
+    </style>
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">Thriven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">
+                            <i class="fas fa-home d-lg-none me-2"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-tag d-lg-none me-2"></i>Pricing
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/"><i class="fas fa-free-code-camp me-2"></i>Free Tier</a></li>
+                            <li><a class="dropdown-item" href="/exclusive.html"><i class="fas fa-star me-2"></i>Exclusive</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/refund_policy.html"><i class="fas fa-undo me-2"></i>Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-hand-holding-usd d-lg-none me-2"></i>Funding
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/funding.html"><i class="fas fa-comment-dollar me-2"></i>Request Funding</a></li>
+                            <li><a class="dropdown-item" href="/donate.html"><i class="fas fa-donate me-2"></i>Donate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact_us.html">
+                            <i class="fas fa-envelope d-lg-none me-2"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about_us.html">
+                            <i class="fas fa-info-circle d-lg-none me-2"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                        <a class="btn btn-outline-primary" href="/login.html">
+                            <i class="fas fa-sign-in-alt d-lg-none me-2"></i>Sign In
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    
+        
+    <section class="hero-section">
+        <div class="container text-center privacy-hero">
+            <i class="fas fa-shield-alt legal-icon"></i>
+            <article>
+                <span class="helem">PRIVACY POLICY</span>
+                <span class="o-pay">
+                    We value your privacy. This policy explains how we collect, use and protect your personal data.
+                    <strong class="blc">Last updated [ March 18, 24 ]</strong>
+                </span>
+            </article>
+            <p class="co-p text-muted mt-3">
+                By using our website, you agree to be bound by the following <b>privacy policy</b>.
+            </p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="t-c">
+            <div class="header">
+                <details>
+                    <summary>
+                        <h2 class="section-title">TABLE OF CONTENTS<i class="fas fa-chevron-down d-lg-none" id="toggle-icon"></i> </h2>
+
+                    </summary>
+                    <hr/>
+                    <div class="contents2">
+                        <a href="#A">AGREEMENT TO PRIVACY POLICY</a>
+                        <a href="#B">INFORMATION WE COLLECT</a>
+                        <a href="#C">HOW WE USE YOUR INFORMATION</a>
+                        <a href="#D">OUR ADVERTISING PARTNERS</a>
+                        <a href="#E">CCPA PRIVACY RIGHTS</a>
+                        <a href="#F">CHILDREN'S INFORMATION</a>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <div class="terms-text">
+     
+				
+<div id="A"></div>
+<h2>AGREEMENT TO PRIVACY POLICY</h2>
+<p class="p">At Thriven, accessible from <a href="https://thriven.cloud">https://thriven.cloud</a> one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by Thriven and how we use it.</p>
+<p>If you have additional questions or require more information about our Privacy Policy, do not hesitate to<a href="/contact_us.html"> contact us</a>.</p>
+
+<p>This Privacy Policy applies only to our online activities and is valid for visitors to our website with regards to the information that they shared and/or collect in Thriven. This policy is not applicable to any information collected offline or via channels other than this website. Our Privacy Policy was created with the help of the 
+<a href="https://h-supertools.com/web/privacy-policy-generator/">H-supertools Privacy Policy Generator</a>.</p>
+
+<h2>Consent</h2>
+
+<p>By using our website, you hereby consent to our Privacy Policy and agree to its terms.</p>
+<div id="B"></div>
+<h2>Information we collect</h2>
+
+<p>The personal information that you are asked to provide, and the reasons why you are asked to provide it, will be made clear to you at the point we ask you to provide your personal information.</p>
+<p>If you contact us directly, we may receive additional information about you such as your name, email address, phone number, the contents of the message and/or attachments you may send us, and any other information you may choose to provide.</p>
+<p>When you register for an Account, we may ask for your contact information, including items such as name, company name, address, email address, and telephone number.</p>
+<div id="C"></div>
+<h2>How we use your information</h2>
+
+<p>We use the information we collect in various ways, including to:</p>
+
+<ul>
+<li>Provide, operate, and maintain our website</li>
+<li>Improve, personalize, and expand our website</li>
+<li>Understand and analyze how you use our website</li>
+<li>Develop new products, services, features, and functionality</li>
+<li>Communicate with you, either directly or through one of our partners, including for customer service, to provide you with updates and other information relating to the website, and for marketing and promotional purposes</li>
+<li>Send you emails</li>
+<li>Find and prevent fraud</li>
+</ul>
+
+<h2>Log Files</h2>
+
+<p>Thriven follows a standard procedure of using log files. These files log visitors when they visit websites. All hosting companies do this and a part of hosting services' analytics. The information collected by log files include internet protocol (IP) addresses, browser type, Internet Service Provider (ISP), date and time stamp, referring/exit pages, and possibly the number of clicks. These are not linked to any information that is personally identifiable. The purpose of the information is for analyzing trends, administering the site, tracking users' movement on the website, and gathering demographic information.</p>
+
+<h2>Cookies and Web Beacons</h2>
+
+<p>Like any other website, Thriven uses 'cookies'. These cookies are used to store information including visitors' preferences, and the pages on the website that the visitor accessed or visited. The information is used to optimize the users' experience by customizing our web page content based on visitors' browser type and/or other information.</p>
+
+<h2>Google DoubleClick DART Cookie</h2>
+
+<p>Google is one of a third-party vendor on our site. It also uses cookies, known as DART cookies, to serve ads to our site visitors based upon their visit to www.website.com and other sites on the internet. However, visitors may choose to decline the use of DART cookies by visiting the Google ad and content network Privacy Policy at the following URL -<a href="https://policies.google.com/technologies/ads">https://policies.google.com/<br>technologies/ads</a></p>
+
+<h2>Our Advertising Partners</h2>
+
+<p>Some of advertisers on our site may use cookies and web beacons. Our advertising partners are listed below. Each of our advertising partners has their own Privacy Policy for their policies on user data. For easier access, we hyperlinked to their Privacy Policies below.</p>
+
+<ul>
+    <li>
+        <p>Google</p>
+        <p><a href="https://policies.google.com/technologies/ads">https://policies.google.com
+/technologies/ads</a></p>
+    </li>
+</ul>
+
+<div id="D"></div>
+<h2>Advertising Partners Privacy Policies</h2>
+
+<P>You may consult this list to find the Privacy Policy for each of the advertising partners of Thriven.</p>
+
+<p>Third-party ad servers or ad networks uses technologies like cookies, JavaScript, or Web Beacons that are used in their respective advertisements and links that appear on Thriven, which are sent directly to users' browser. They automatically receive your IP address when this occurs. These technologies are used to measure the effectiveness of their advertising campaigns and/or to personalize the advertising content that you see on websites that you visit.</p>
+
+<p>Note that Thriven has no access to or control over these cookies that are used by third-party advertisers.</p>
+
+<h2>Third Party Privacy Policies</h2>
+
+<p>Thriven's Privacy Policy does not apply to other advertisers or websites. Thus, we are advising you to consult the respective Privacy Policies of these third-party ad servers for more detailed information. It may include their practices and instructions about how to opt-out of certain options. </p>
+
+<p>You can choose to disable cookies through your individual browser options. To know more detailed information about cookie management with specific web browsers, it can be found at the browsers' respective websites.</p>
+
+<div id="E"></div>
+<h2>CCPA Privacy Rights (Do Not Sell My Personal Information)</h2>
+
+<p>Under the CCPA, among other rights, California consumers have the right to:</p>
+<p>Request that a business that collects a consumer's personal data disclose the categories and specific pieces of personal data that a business has collected about consumers.</p>
+<p>Request that a business delete any personal data about the consumer that a business has collected.</p>
+<p>Request that a business that sells a consumer's personal data, not sell the consumer's personal data.</p>
+<p>If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us.</p>
+
+<h2>GDPR Data Protection Rights</h2>
+
+<p>We would like to make sure you are fully aware of all of your data protection rights. Every user is entitled to the following:</p>
+<p>The right to access - You have the right to request copies of your personal data. We may charge you a small fee for this service.</p>
+<p>The right to rectification - You have the right to request that we correct any information you believe is inaccurate. You also have the right to request that we complete the information you believe is incomplete.</p>
+<p>The right to erasure - You have the right to request that we erase your personal data, under certain conditions.</p>
+<p>The right to restrict processing - You have the right to request that we restrict the processing of your personal data, under certain conditions.</p>
+<p>The right to object to processing - You have the right to object to our processing of your personal data, under certain conditions.</p>
+<p>The right to data portability - You have the right to request that we transfer the data that we have collected to another organization, or directly to you, under certain conditions.</p>
+<p>If you make a request, we have one month to respond to you. If you would like to exercise any of these rights, please contact us.</p>
+<div id="F"></div>
+<h2>Children&apos;s Information</h2>
+
+<p>Another part of our priority is adding protection for children while using the internet.We encourage parents and guardians to observe, participate in, and/or monitor and guide their online activity.</p>
+
+<p>Thriven does not knowingly collect any Personal Identifiable Information from children under the age of <span class="spn">13</span>. If you think that your child provided this kind of information on our website, we strongly encourage you to contact us immediately and we will do our best efforts to promptly remove such information from our records.</p>
+	
+	
+		
+
+
+	
+		<br>
+
+	
+	</div>
+         </div>
+    </div>
+    <!-- CTA Section -->
+    <section class="cta-section">
+  <div class="container text-center">
+    <h2 class="cta-title">Need Help or More Information?</h2>
+    <p class="mb-4">We're here to assist you with any questions or concerns.</p>
+    <a href="/contact_us.html" class="btn btn-cta"><i class="fas fa-comments"></i> Contact Us</a>
+  </div>
+</section>
+    </section>
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="mb-0">
+                    <h5 class="footer-title">Thriven</h5>
+                    <p class="Abtext mb-0">
+                  Our Privacy Policy prioritizes your data safety. By using Thriven&apos;s services, you consent to the collection and use of your information as outlined in our policy.
+                    </p>
+                    <div class="d-flex">
+                        <a href="https://www.facebook.com/profile.php?id=61575893152201&mibextid=ZbWKwL" class="social-icon me-2">
+  <i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://x.com/thrivencloud?t=luY0lAYKXzt26erDJUTn0A&s=09" class="social-icon me-2">
+  
+  <i class="fab fa-x-twitter"></i>
+</a>
+
+<a href="https://www.instagram.com/thriven.cloud/profilecard/?igsh=MWVzanI3Z2YwODEyeQ==" class="social-icon me-2">
+  <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/thriven-cloud-cs-988995362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon me-2">
+  <i class="fab fa-linkedin-in"></i>
+</a>   
+                    </div>
+                </div>
+                <section class="ftr">
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/about_us.html" class="footer-link">About Us</a></li>
+                        <li><a href="/contact_us.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="/community.html" class="footer-link">Community</a></li>
+                        <li><a href="/careers.html" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/terms_of_service.html" class="footer-link">Terms of Service</a></li>
+                        <li><a href="/privacy_policy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="/disclaimer.html" class="footer-link">Disclaimer</a></li>
+                        <!--<li><a href="#" class="footer-link">Cookie Policy</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Pricing</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="footer-link">Free Tier</a></li>
+                        <li><a href="/exclusive.html" class="footer-link">Exclusive</a></li>
+                        <li><a href="/enterprise.html" class="footer-link">Enterprise</a></li>
+                        <!--<li><a href="#" class="footer-link">Compare Plans</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Funding</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/funding.html" class="footer-link">Request Funding</a></li>
+                        <li><a href="/donate.html" class="footer-link">Donate</a></li>
+                        <li><a href="/partnership.html" class="footer-link">Partnership</a></li>
+                        
+                          <!--<li><a href="#" class="footer-link">Grants</a></li>-->
+                    </ul>
+                </div>
+            </div>
+             </section>
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2024 Thriven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll Theme Functionality
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Menu Toggle
+        document.querySelector('.navbar-toggler').addEventListener('click', function() {
+            const icon = this.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+            this.blur();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            if (window.innerWidth < 992 && !event.target.closest('.navbar-collapse') && 
+                !event.target.closest('.navbar-toggler') && navbarCollapse.classList.contains('show')) {
+                new bootstrap.Collapse(navbarCollapse).hide();
+                navbarToggler.querySelector('i').classList.replace('fa-times', 'fa-bars');
+            }
+        });
+        document.querySelector('.section-title').addEventListener('click', function() {
+  var icon = document.getElementById('toggle-icon');
+  icon.classList.toggle('fa-chevron-down');
+  icon.classList.toggle('fa-chevron-up');
+});
+    </script>
+</body>
+</html>

@@ -1,0 +1,1359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refund Policy | Thriven</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+     <style>
+      :root {
+    --primary-blue: #5236FA;
+    --secondary-blue: #0b5ed7;
+    --light-blue: #e7f1ff;
+    --dark-blue: #052c65;
+    --accent-blue: #3d8bfd;
+    --dark-color: #293056;
+    --light-color: #f8f9fa;
+    --accent-color: #401DD7;
+    --primary-color: #5730F5;
+    --gradient-primary: linear-gradient(135deg, var(--primary-blue) 0%, #401DD7 100%);
+    --gradient-secondary: linear-gradient(135deg, #f8f9ff 0%, #e7f1ff 100%);
+    --shadow-light: 0 5px 15px rgba(0, 0, 0, 0.05);
+    --shadow-medium: 0 8px 25px rgba(0, 0, 0, 0.1);
+    --shadow-dark: 0 12px 30px rgba(0, 0, 0, 0.15);
+    --border-radius: 12px;
+    --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+  
+    color: var(--dark-color);
+    background-color: #f8f9fa;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+p, li, .about-card, .process-step, .timeline-card {
+    color: var(--dark-color) !important;
+}
+
+
+.hero-section p {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+.blc {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+.footer-link {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+.copyright {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+.Abtext {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+
+
+/*.navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+    padding: 18px 0;
+    width: 100%;
+    transition: var(--transition);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.navbar.scrolled {
+    padding: 12px 0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.navbar > .container {
+    max-width: 100%;
+    padding-right: 15px;
+    padding-left: 15px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+.navbar-brand {
+    font-family: "Boldonse", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    letter-spacing: 8px;
+    color: var(--primary-color);
+    font-size: 1.8rem;
+    margin-right: 1rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.navbar-brand::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--gradient-primary);
+    transition: var(--transition);
+}
+
+.navbar-brand:hover::after {
+    width: 100%;
+}
+
+.nav-link {
+    color: var(--dark-color);
+    font-weight: 500;
+    margin: 0 0.5rem;
+    position: relative;
+    padding: 10px 0;
+    white-space: nowrap;
+    transition: var(--transition);
+    border-radius: 6px;
+}
+
+.nav-link::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 100%;
+    background: var(--gradient-primary);
+    top: 0;
+    left: 0;
+  
+    z-index: -1;
+    border-radius: 6px;
+    transition: var(--transition);
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: white !important;
+    border: none !important;
+    transform: translateY(-2px);
+}
+
+.nav-link:hover::before,
+.nav-link.active::before {
+    width: 100%;
+}
+
+.navbar-toggler {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    padding: 8px;
+    border-radius: 8px;
+    transition: var(--transition);
+}
+
+.navbar-toggler:hover {
+    background: var(--light-blue);
+}
+
+.navbar-toggler:focus {
+   // box-shadow: 0 0 0 3px rgba(82, 54, 250, 0.2);
+}
+
+@media (max-width: 991.98px) {
+    .navbar-collapse {
+        background-color: white;
+        padding: 20px;
+        margin-left: -15px;
+        margin-right: -15px;
+        width: calc(100% + 30px);
+        height: calc(100vh - 70px) !important;
+        overflow-y: auto;
+        border-radius: 0 0 var(--border-radius) var(--border-radius);
+        border-top: 1px solid #f0f0f0;
+        box-shadow: var(--shadow-medium);
+        margin-top: 15px;
+    }
+    
+    .nav-item {
+        margin: 8px 0;
+    }
+    
+    .nav-link {
+        margin: 0;
+        white-space: normal;
+        padding: 12px 16px;
+    }
+}
+
+@media (min-width: 992px) {
+    .navbar-nav {
+        align-items: center;
+    }
+    .navbar-nav .btn {
+        margin-top: 0;
+    }
+}*/
+
+ .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-family: "Boldonse", system-ui;
+            font-weight: 400;
+            letter-spacing: 10px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .navbar-nav {
+            align-items:left;// center;
+        }
+
+        .nav-link {
+            color: var(--dark-color);
+            font-weight: 500;
+            margin: 0 0.5rem;
+            padding: 8px 0;
+            transition: all 0.3s ease;
+        }
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                 background-color: white;
+                padding: 20px;
+                margin-left: -15px;
+                margin-right: -15px;
+                width: calc(100% + 30px);
+                height: calc(100vh - 56px) !important;
+                overflow-y: auto;
+               
+                border-radius: 0 0 10px 10px;
+                border-top:1px solid #f8f8f8;
+                box-shadow: none;/*0 5px 15px rgba(0, 0, 0, 0.1);*/
+                margin-top: 15px;
+            }
+            
+            .nav-link {
+                margin: 5px 0;
+            }
+        }
+        @media (min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+  .navbar-nav .btn {
+    margin-top: 0;
+  }
+}
+.navbar-toggler {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+   .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+          .btn--primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+   @media (min-width: 992px) {
+    .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+             margin:0px 1rem;
+            font-weight: 500;
+        }
+}
+/*.btn-outline-primary {
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+    transition: var(--transition);
+    padding: 12px 28px;
+    font-weight: 500;
+    border-radius: 10px;
+    position: relative;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.btn-outline-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    background: var(--gradient-primary);
+    transition: var(--transition);
+    z-index: -1;
+}
+
+.btn-outline-primary:hover {
+    color: white;
+    border-color: transparent;
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-medium);
+}
+
+.btn-outline-primary:hover::before {
+    width: 100%;
+}*/
+
+.hero-section {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 6rem 20px 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" opacity="0.05"><polygon fill="white" points="0,1000 1000,0 1000,1000"/></svg>');
+    background-size: cover;
+}
+
+.hero-title {
+    font-weight: 700;
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    position: relative;
+    line-height: 1.2;
+}
+
+.helem {
+    font-size: 3rem;
+    font-weight: 700;
+    color: white;
+    display: block;
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.o-pay {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.9);
+    max-width: 800px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+.blc {
+    display: block;
+    margin-top: 1rem;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.section-title {
+    color: var(--dark-blue);
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding-bottom: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--gradient-primary);
+    border-radius: 3px;
+}
+
+.about-card {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    transition: var(--transition);
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+    /* Added for consistency inside the card */
+    color: var(--dark-color); 
+}
+
+.about-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: var(--gradient-primary);
+    transition: var(--transition);
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.about-card:hover::before {
+    width: 8px;
+}
+
+.privacy-hero {
+    text-align: center;
+    padding: 6rem 0 4rem;
+    position: relative;
+}
+
+.t-c {
+    background: white;
+    padding: 2.5rem;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    margin: 2rem auto;
+    max-width: 900px;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.t-c details {
+    border: none;
+    padding: 1rem 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.t-c details:last-child {
+    border-bottom: none;
+}
+
+.t-c summary {
+    cursor: pointer;
+    list-style: none;
+    border: none;
+    padding: 1rem 0;
+    font-weight: 600;
+    color: var(--dark-blue);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: var(--transition);
+}
+
+.t-c summary:hover {
+    color: var(--primary-color);
+}
+
+.t-c summary::-webkit-details-marker {
+    display: none;
+}
+
+.t-c svg {
+    transition: var(--transition);
+    margin-left: 10px;
+    color: var(--primary-color);
+}
+
+.t-c[open] svg {
+    transform: rotate(180deg);
+}
+
+.contents2 a {
+    display: block;
+    padding: 1rem 0;
+    color: var(--dark-color);
+    text-decoration: none;
+    border-bottom: 1px solid #f0f0f0;
+    transition: var(--transition);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    position: relative;
+    padding-left: 0;
+}
+
+.contents2 a::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 2px;
+    background: var(--gradient-primary);
+    transition: var(--transition);
+}
+
+.contents2 a:hover {
+    color: var(--primary-blue);
+    padding-left: 20px;
+}
+
+.contents2 a:hover::before {
+    width: 12px;
+}
+
+.terms-text {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 3rem;
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.terms-text h2 {
+    font-weight: 600;
+    color: var(--dark-blue);
+    margin: 2.5rem 0 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 2px solid;
+    border-image: var(--gradient-primary);
+    border-image-slice: 1;
+    text-transform: uppercase;
+    font-size: 1.5rem;
+    letter-spacing: 0.5px;
+}
+
+.terms-text p {
+    line-height: 1.8;
+    /* Changed this for consistency */
+    color: var(--dark-color);
+    margin-bottom: 1.5rem;
+}
+
+.terms-text ul {
+    padding-left: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.terms-text li {
+    margin-bottom: 1rem;
+    position: relative;
+    padding-left: 10px;
+    /* Changed this for consistency */
+    color: var(--dark-color);
+}
+
+.terms-text li::before {
+    content: '';
+    position: absolute;
+    left: -15px;
+    top: 12px;
+    width: 6px;
+    height: 6px;
+    background: var(--primary-blue);
+    border-radius: 50%;
+}
+
+.legal-icon {
+    font-size: 3.5rem;
+    color: #fff;//rgba(255, 255, 255, 0.2);
+    margin-bottom: 1.5rem;
+    display: inline-block;
+    padding: 1rem;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+
+.card-gap {
+    margin: 1.5rem 0 !important;   /* same spacing across all */
+}
+
+/* About Card */
+.about-card {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255,255,255,0.2);
+    position: relative;
+    overflow: visible; 
+}
+
+/* Refund Process Section */
+.refund-process {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin: 2.5rem 0;
+}
+
+/* Process Step (Refund + Timeline) */
+.process-step {
+    display: flex;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    padding: 2rem;
+    background: var(--gradient-secondary);
+    border-left: 4px solid var(--primary-blue);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    transition: var(--transition);
+    position: relative;
+    overflow: visible;
+    min-height: auto;
+    word-break: break-word;
+    /* Added for consistency inside the process step */
+    color: var(--dark-color);
+}
+
+/* Hover overlay */
+.process-step::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.process-step:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-medium);
+}
+
+.process-step:hover::before {
+    opacity: 0.05;
+}
+
+/* Step Number */
+.step-number {
+    background: var(--gradient-primary);
+    color: white;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    flex-shrink: 0;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 4px 10px rgba(82, 54, 250, 0.3);
+}
+
+.process-content {
+    flex: 1;
+    min-width: 250px;
+    /* Added for consistency */
+    color: var(--dark-color);
+}
+
+/* Timeline Cards – Unified with process-step */
+.timeline-card {
+    padding: 1.7rem 2rem;
+    background: #f8f9ff;
+    border-left: 4px solid var(--primary-blue);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-light);
+    overflow: visible !important;
+    word-break: break-word !important;
+    flex-wrap: wrap;
+    min-height: auto;
+    /* Added for consistency inside the timeline card */
+    color: var(--dark-color);
+}
+.refund-process,
+#timeline {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem !important;
+    margin: 2.5rem 0;
+}
+/* Mobile */
+@media (max-width: 768px) {
+    .process-step {
+        padding: 1.5rem;
+        gap: 1rem;
+    }
+    .step-number {
+        width: 38px;
+        height: 38px;
+    }
+    .timeline-card {
+        padding: 1.4rem 1.5rem;
+    }
+}
+
+
+.footer {
+    background: var(--dark-color);
+    color: white;
+    padding: 5rem 0 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.footer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" opacity="0.03"><polygon fill="white" points="0,0 1000,1000 0,1000"/></svg>');
+    background-size: cover;
+}
+
+.footer-title {
+    font-weight: 600;
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    width: 40px;
+    height: 2px;
+    background: var(--primary-color);
+    bottom: 0;
+    left: 0;
+    border-radius: 2px;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    display: block;
+    margin-bottom: 12px;
+    text-decoration: none;
+    transition: var(--transition);
+    white-space: nowrap;
+    position: relative;
+    padding-left: 0;
+}
+
+.footer-link::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 0;
+    height: 1px;
+    background: var(--primary-color);
+    transition: var(--transition);
+}
+
+.footer-link:hover {
+    color: white;
+    padding-left: 15px;
+}
+
+.footer-link:hover::before {
+    width: 10px;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    margin-right: 12px;
+    transition: var(--transition);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+}
+
+.social-icon::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: var(--transition);
+}
+
+.social-icon i {
+    position: relative;
+    z-index: 1;
+}
+
+.social-icon:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.social-icon:hover::before {
+    opacity: 1;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 25px;
+    margin-top: 50px;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.ftr {
+    display: grid;
+    gap: 2rem 0;
+    grid-template-columns: repeat(2, 1fr);
+    position: relative;
+    z-index: 1;
+}
+
+.Abtext {
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.7;
+}
+
+@media (min-width: 900px) {
+    .ftr {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 0 2rem;
+    }
+}
+
+#gr {
+    margin-top: 25px;
+}
+
+.cta-section {
+    background: transparent;
+    color: var(--dark-blue);
+    padding: 5rem 0;
+    border-radius: var(--border-radius);
+    margin-bottom: 0;
+    text-align: center;
+}
+
+.cta-title {
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    font-size: 2.5rem;
+}
+
+.btn-cta {
+    color: white;
+    border-color: var(--primary-color);
+    background: var(--gradient-primary);
+    transition: var(--transition);
+    font-weight: 600;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    border: none;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(82, 54, 250, 0.3);
+}
+
+.btn-cta::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    transform: translateX(-100%);
+    transition: var(--transition);
+}
+
+.btn-cta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(82, 54, 250, 0.4);
+}
+
+.btn-cta:hover::before {
+    transform: translateX(0);
+}
+
+.co-p {
+    color: white !important;
+}
+
+.d-flex {
+    padding: 2rem 0;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Additional enhancements for better visual hierarchy */
+h1, h2, h3, h4, h5, h6 {
+    line-height: 1.3;
+    margin-bottom: 1rem;
+}
+
+p {
+    margin-bottom: 1.5rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+/* Smooth scrolling for better UX */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Focus states for accessibility */
+a:focus, button:focus {
+  //  outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+/* Loading animation for elements */
+.fade-in {
+    animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+    </style>
+
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">Thriven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">
+                            <i class="fas fa-home d-lg-none me-2"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-tag d-lg-none me-2"></i>Pricing
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/"><i class="fas fa-free-code-camp me-2"></i>Free Tier</a></li>
+                            <li><a class="dropdown-item" href="/exclusive.html"><i class="fas fa-star me-2"></i>Exclusive</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/refund_policy.html"><i class="fas fa-undo me-2"></i>Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-hand-holding-usd d-lg-none me-2"></i>Funding
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/funding.html"><i class="fas fa-comment-dollar me-2"></i>Request Funding</a></li>
+                            <li><a class="dropdown-item" href="/donate.html"><i class="fas fa-donate me-2"></i>Donate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact_us.html">
+                            <i class="fas fa-envelope d-lg-none me-2"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about_us.html">
+                            <i class="fas fa-info-circle d-lg-none me-2"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                        <a class="btn btn-outline-primary" href="/login.html">
+                            <i class="fas fa-sign-in-alt d-lg-none me-2"></i>Sign In
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <section class="hero-section">
+        <div class="container text-center privacy-hero">
+            <i class="fas fa-hand-holding-usd legal-icon"></i>
+            <article>
+                <span class="helem">REFUND POLICY</span>
+                <span class="o-pay">
+                    At Thriven, we strive to provide exceptional services and products. This refund policy outlines our guidelines for requesting and processing refunds.
+                    <strong class="blc">Last updated: October 15, 2023</strong>
+                </span>
+            </article>
+            <p class="co-p text-muted mt-3">
+                By using our services, you acknowledge that you have read, understood and agree to be bound by this refund policy.
+            </p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="t-c">
+            <div class="header">
+                <details>
+                    <summary>
+                        <h2 class="section-title">TABLE OF CONTENTS<i class="fas fa-chevron-down d-lg-none" id="toggle-icon"></i></h2>
+                    </summary>
+                    <hr/>
+                    <div class="contents2">
+                        <a href="#eligibility">Refund Eligibility</a>
+                        <a href="#process">Refund Process</a>
+                        <a href="#timeline">Refund Timeline</a>
+                        <a href="#exceptions">Exceptions</a>
+                        <a href="#digital">Digital Products</a>
+                        <a href="#subscriptions">Subscriptions</a>
+                        <a href="#contact">Contact Us</a>
+                    </div>
+                </details>
+            </div>
+        </div>
+
+        <div class="terms-text">
+            <div id="eligibility"></div>
+            <h2>Refund Eligibility</h2>
+            
+            <p>We want you to be completely satisfied with your Thriven services. If you're not happy with your purchase, we're here to help.</p>
+            
+            <h4>Full Refunds</h4>
+            <p>You are eligible for a full refund if:</p>
+            <ul>
+                <li>Your refund request is made within 30 days of purchase</li>
+                <li>You have not utilized more than 25% of the service benefits</li>
+                <li>The service does not perform as described</li>
+                <li>You experienced technical issues that we cannot resolve</li>
+            </ul>
+            
+            <h4>Partial Refunds</h4>
+            <p>Partial refunds may be granted if:</p>
+            <ul>
+                <li>You've used between 25% and 50% of service benefits (50% refund)</li>
+                <li>Technical issues were partially resolved (case-by-case evaluation)</li>
+                <li>Exceptional circumstances apply (at our discretion)</li>
+            </ul>
+            
+            <div class="highlight-box">
+                <h5><i class="fas fa-exclamation-circle me-2"></i>Important Note</h5>
+                <p>Refund eligibility is determined on a case-by-case basis and ultimately at the discretion of Thriven. We reserve the right to deny refund requests that don't meet the criteria outlined in this policy.</p>
+            </div>
+            
+            <div id="process"></div>
+            <h2>Refund Process</h2>
+            
+            <p>To request a refund, please follow these steps:</p>
+            
+            <div class="refund-process">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h4>Contact Support</h4>
+                        <p>Email our support team at support@thriven.cloud with your refund request. Include your full name, email address associated with your account, and reason for requesting a refund.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h4>Evaluation</h4>
+                        <p>Our team will review your request and may ask for additional information. This evaluation typically takes 3-5 business days.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h4>Decision</h4>
+                        <p>You will receive an email notification regarding our decision. If approved, the refund will be processed to your original payment method.</p>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h4>Processing</h4>
+                        <p>Once approved, refunds are typically processed within 5-10 business days. The time it takes for the refund to appear in your account depends on your payment provider.</p>
+                    </div>
+                </div>
+            </div>
+            
+            
+<h2>Refund Timeline</h2>
+<p>Here’s an easy-to-read breakdown of our refund process:</p>
+
+<div id="timeline">
+    <div class="process-step">
+        <div class="step-number">1</div>
+        <div class="step-content">
+            <h4>Request Submission</h4>
+            <span>Within 30 days of purchase</span>
+            <p>Refund requests must be submitted within 30 days of the original purchase date.</p>
+        </div>
+    </div>
+
+    <div class="process-step">
+        <div class="step-number">2</div>
+        <div class="step-content">
+            <h4>Evaluation</h4>
+            <span>3-5 business days</span>
+            <p>Our team reviews your request and eligibility.</p>
+        </div>
+    </div>
+
+    <div class="process-step">
+        <div class="step-number">3</div>
+        <div class="step-content">
+            <h4>Approval & Processing</h4>
+            <span>5-10 business days</span>
+            <p>Once approved, the refund is processed to the original payment method.</p>
+        </div>
+    </div>
+
+    <div class="process-step">
+        <div class="step-number">4</div>
+        <div class="step-content">
+            <h4>Funds Received</h4>
+            <span>Varies by provider</span>
+            <p>The time for funds to appear in your account depends on your bank or payment processor.</p>
+        </div>
+    </div>
+</div>
+            <div id="exceptions"></div>
+            <h2>Exceptions</h2>
+            
+            <h4>Non-refundable Services</h4>
+            <p>The following services and situations are generally not eligible for refunds:</p>
+            <ul>
+                <li>Services that have been fully utilized or completed</li>
+                <li>Customized or personalized services</li>
+                <li>Digital products that have been downloaded or accessed</li>
+                <li>Services purchased during special promotions or sales</li>
+                <li>Membership renewals after the initial 30-day period</li>
+            </ul>
+            
+            <h4>Chargebacks</h4>
+            <p>If you file a chargeback without first contacting our support team, your account may be suspended and you may be permanently banned from using our services. We encourage you to contact us directly to resolve any issues before initiating a chargeback.</p>
+            
+            <div id="digital"></div>
+            <h2>Digital Products</h2>
+            
+            <p>Due to the nature of digital products, refunds are generally not provided once a digital product has been accessed or downloaded. Exceptions may be made in cases where:</p>
+            <ul>
+                <li>The product is significantly different from its description</li>
+                <li>The product is defective or doesn't work as advertised</li>
+                <li>You haven't downloaded or accessed the product</li>
+            </ul>
+            
+            <div id="subscriptions"></div>
+            <h2>Subscriptions</h2>
+            
+            <p>Cancelling your subscription stops future charges but does not generate a refund for previously billed periods. If you wish to request a refund for your most recent payment, you must submit a refund request following the process outlined above.</p>
+            
+            <div id="contact"></div>
+            <h2>Contact Us</h2>
+            
+            <p>If you have any questions about our refund policy or need to request a refund, please contact our support team:</p>
+            
+            <ul>
+                <li>Email: support@thriven.cloud</li>
+                <li>Hours: Monday-Friday, 9AM-6PM EST</li>
+            </ul>
+            
+            <p>We aim to respond to all refund requests within 24-48 hours during business days.</p>
+        </div>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container text-center">
+            <h2 class="cta-title">Need Help With a Refund?</h2>
+            <p class="mb-4">Our support team is here to assist you with any questions or concerns about refunds.</p>
+            <a href="/contact_us.html" class="btn btn-cta"><i class="fas fa-comments"></i> Contact Support</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="mb-0">
+                    <h5 class="footer-title">Thriven</h5>
+                    <p class="Abtext mb-0">
+                        Information and resources are provided without warranties or liabilities. Use at your own risk and comply with copyright and lawful usage.
+                    </p>
+                    <div class="d-flex">
+                        <a href="https://www.facebook.com/profile.php?id=61575893152201&mibextid=ZbWKwL" class="social-icon me-2">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://x.com/thrivencloud?t=luY0lAYKXzt26erDJUTn0A&s=09" class="social-icon me-2">
+                            <i class="fab fa-x-twitter"></i>
+                        </a>
+                        <a href="https://www.instagram.com/thriven.cloud/profilecard/?igsh=MWVzanI3Z2YwODEyeQ==" class="social-icon me-2">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/thriven-cloud-cs-988995362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon me-2">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <section class="ftr">
+                    <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                        <h5 class="footer-title">Company</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="/about_us.html" class="footer-link">About Us</a></li>
+                            <li><a href="/contact_us.html" class="footer-link">Contact Us</a></li>
+                            <li><a href="/community.html" class="footer-link">Community</a></li>
+                            <li><a href="/careers.html" class="footer-link">Careers</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                        <h5 class="footer-title">Legal</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="/terms_of_service.html" class="footer-link">Terms of Service</a></li>
+                            <li><a href="/privacy_policy.html" class="footer-link">Privacy Policy</a></li>
+                            <li><a href="/refund_policy.html" class="footer-link">Refund Policy</a></li>
+                            <li><a href="/disclaimer.html" class="footer-link">Disclaimer</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                        <h5 class="footer-title">Pricing</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="/" class="footer-link">Free Tier</a></li>
+                            <li><a href="/exclusive.html" class="footer-link">Exclusive</a></li>
+                            <li><a href="/enterprise.html" class="footer-link">Enterprise</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="footer-title">Funding</h5>
+                        <ul class="list-unstyled">
+                            <li><a href="/funding.html" class="footer-link">Request Funding</a></li>
+                            <li><a href="/donate.html" class="footer-link">Donate</a></li>
+                            <li><a href="/partnership.html" class="footer-link">Partnership</a></li>
+                        </ul>
+                    </div>
+                </section>
+            </div>
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2024 Thriven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll Theme Functionality
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Menu Toggle
+        document.querySelector('.navbar-toggler').addEventListener('click', function() {
+            const icon = this.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+            this.blur();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            if (window.innerWidth < 992 && !event.target.closest('.navbar-collapse') && 
+                !event.target.closest('.navbar-toggler') && navbarCollapse.classList.contains('show')) {
+                new bootstrap.Collapse(nbarCollapse).hide();
+                navbarToggler.querySelector('i').classList.replace('fa-times', 'fa-bars');
+            }
+        });
+        
+        document.querySelector('.section-title').addEventListener('click', function() {
+            var icon = document.getElementById('toggle-icon');
+            icon.classList.toggle('fa-chevron-down');
+            icon.classList.toggle('fa-chevron-up');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

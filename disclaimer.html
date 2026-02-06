@@ -1,0 +1,742 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disclaimer | Thriven</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+ 
+    <style>
+        :root {
+            --primary-blue: #5236FA;
+            --secondary-blue: #0b5ed7;
+            --light-blue: #e7f1ff;
+            --dark-blue: #052c65;
+            --accent-blue: #3d8bfd;
+            --dark-color: #293056;
+            --light-color: #f8f9fa;
+            --accent-color: #401DD7;
+            --primary-color: #5730F5;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #212529;
+            background-color: #f8f9fa;
+        }
+
+        /* Navbar Styles */
+        .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar-brand {
+            font-family: "Boldonse", system-ui;
+            font-weight: 400;
+            letter-spacing: 10px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+        }
+
+        .navbar-nav {
+            align-items:left;// center;
+        }
+
+        .nav-link {
+            color: var(--dark-color);
+            font-weight: 500;
+            margin: 0 0.5rem;
+            padding: 8px 0;
+            transition: all 0.3s ease;
+        }
+
+       .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+        
+   @media (min-width: 992px) {
+    .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+             margin:0px 1rem;
+            font-weight: 500;
+        }
+}
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+            padding: 1rem 20px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-title {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+              .section-title {
+            color: var(--dark-blue);
+              font-weight: 600;
+              display: flex;
+        justify-content: space-between;
+        align-items: center;
+        //    font-weight: 700;
+           // margin-bottom: 2rem;
+            position: relative;
+            //padding-bottom: 0.5rem;
+        }
+        
+    
+        .section-title[aria-expanded="true"] #toggle-icon::before {
+  content: "\f077"; /* fa-chevron-up */
+}
+
+.section-title[aria-expanded="false"] #toggle-icon::before {
+  content: "\f078"; /* fa-chevron-down */
+}
+
+        .about-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            padding: 2rem;
+            margin-bottom: 2rem;
+        }
+
+       
+        /* Responsive Adjustments */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background-color: white;
+                padding: 20px;
+                margin-left: -15px;
+                margin-right: -15px;
+                width: calc(100% + 30px);
+                height: calc(100vh - 56px) !important;
+                overflow-y: auto;
+               
+                border-radius: 0 0 10px 10px;
+                border-top:1px solid #f8f8f8;
+                box-shadow: none;/*0 5px 15px rgba(0, 0, 0, 0.1);*/
+                margin-top: 15px;
+            }
+            
+            .nav-link {
+                margin: 5px 0;
+            }
+        }
+        @media (min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+  .navbar-nav .btn {
+    margin-top: 0;
+  }
+}
+.navbar-toggler {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+        .privacy-hero {
+            text-align: center;
+            padding: 4rem 0;
+        }
+
+        .helem {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: white;
+            display: block;
+            margin-bottom: 1.5rem;
+        }
+
+        .o-pay {
+            font-size: 1.1rem;
+            color: white;//var(--dark-color);
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.6;
+        }
+
+        .blc {
+            display: block;
+            margin-top: 1rem;
+            color: #f8f8f8;
+        }
+
+        .t-c {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin: 2rem auto;
+            
+            max-width: 800px;
+        }
+
+        .t-c details {
+            border: none;
+            padding: 1rem 0;
+        }
+
+        .t-c summary {
+            cursor: pointer;
+            list-style: none;
+            
+            border: none;
+            padding: 0.5rem 0;
+        }
+
+        .t-c summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .t-c svg {
+            transition: transform 0.3s ease;
+            margin-left: 10px;
+        }
+
+        .t-c[open] svg {
+            transform: rotate(180deg);
+            
+        }
+
+        .contents2 a {
+            display: block;
+            padding: 0.8rem 0;
+            color: var(--dark-color);
+            text-decoration: none;
+            border-bottom: 1px solid #eee;
+            transition: all 0.3s ease;
+           
+  text-transform: uppercase;
+
+
+        }
+
+        .contents2 a:hover {
+            color: var(--primary-blue);
+            padding-left: 10px;
+        }
+
+        .terms-text {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .terms-text h2 {
+        font-weight: 600;
+            color: var(--dark-blue);
+            margin: 2rem 0 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary-blue);
+              text-transform: uppercase;
+        }
+
+        .terms-text p {
+            line-height: 1.7;
+            color: var(--dark-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .terms-text ul {
+            padding-left: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .terms-text li {
+            margin-bottom: 0.8rem;
+        }
+
+        .legal-icon {
+            font-size: 3rem;
+            color: #f8f8f8;//var(--primary-blue);
+            margin-bottom: 1.5rem;
+        }
+   
+/* Footer */
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 80px 0 20px;
+        }
+        
+        .footer-title {
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            font-size: 1.25rem;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--primary-color);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            display: block;
+            margin-bottom: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .footer-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            //margin-bottom: 10px;
+        }
+          .social-icon a{
+           text-decoration: none;
+          }
+        .social-icon:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+           
+            
+             .footer {
+                padding: 50px 0 20px;
+            }
+            
+            .footer-col {
+                margin-bottom: 30px;
+            }
+        }
+        
+          .ftr{
+        display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(2, 1fr);
+  //padding:20px 0px;
+        
+        }
+        .Abtext{
+        color: rgba(255, 255, 255, 0.7);
+        }
+        @media (min-width: 900px) {
+            .ftr{
+         display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(4, 1fr);
+  
+        
+        }
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            //margin-bottom: 10px;
+        }
+           
+            }
+        #gr{
+       margin-top:20px; 
+        }
+         .cta-section {
+            background: transparent;//linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+           color: var(--dark-blue);
+            padding: 4rem 0;
+            border-radius: 10px;
+            margin-bottom:0;
+            //margin-top:0;
+        }
+        
+        .cta-title {
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+     
+        
+        .btn-cta {
+           color: #f8f8f8;//var(--primary-color);
+            border-color: var(--primary-color);
+              background-color: var(--primary-color);
+            transition: all 0.3s ease;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .co-p{
+        
+        color: white !important;
+        }
+        .d-flex{
+
+padding: 1.5rem 0;
+}
+    </style>
+</head>
+<body>
+     <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">Thriven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home d-lg-none me-2"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-tag d-lg-none me-2"></i>Pricing
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/"><i class="fas fa-free-code-camp me-2"></i>Free Tier</a></li>
+                            <li><a class="dropdown-item" href="/exclusive.html"><i class="fas fa-star me-2"></i>Exclusive</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/refund_policy.html"><i class="fas fa-undo me-2"></i>Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-hand-holding-usd d-lg-none me-2"></i>Funding
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/funding.html"><i class="fas fa-comment-dollar me-2"></i>Request Funding</a></li>
+                            <li><a class="dropdown-item" href="/donate.html"><i class="fas fa-donate me-2"></i>Donate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact_us.html">
+                            <i class="fas fa-envelope d-lg-none me-2"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about_us.html">
+                            <i class="fas fa-info-circle d-lg-none me-2"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                        <a class="btn btn-outline-primary" href="/login.html">
+                            <i class="fas fa-sign-in-alt d-lg-none me-2"></i>Sign In
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+        
+    <section class="hero-section">
+        <div class="container text-center privacy-hero">
+         <i class="fas fa-exclamation-triangle legal-icon"></i>
+            <article>
+                <span class="helem">DISCLAIMER</span>
+                <span class="o-pay">
+                   Welcome to Thriven, a platform focused on coding, electronics and innovative technologies. This disclaimer outlines important terms and conditions that govern your use of our website.
+   <strong class="blc">Last updated [ March 18, 24 ]</strong>
+                </span>
+            </article>
+            <p class="co-p text-muted mt-3">
+                By using our website, you acknowledge that you have read, understood and agree to be bound by this disclaimer.
+       </p>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="t-c">
+            <div class="header">
+                <details>
+                    <summary>
+                        <h2 class="section-title">TABLE OF CONTENTS<i class="fas fa-chevron-down d-lg-none" id="toggle-icon"></i> </h2>
+
+                    </summary>
+                    <hr/>
+                    <div class="contents2">
+                         <a  href="#A">Limitation of Liability</a>
+     <a  href="#B">Intellectual Property</a>
+    <a  href="#C">AI-Generated Content</a>
+     <a  href="#D">App Development and Microcomputing</a>
+    <a  href="#E">Website Use</a>
+    <a  href="#F">Governing Law</a>
+    <a  href="#G">Changes to Disclaimer</a>
+     <a  href="#H">Contact</a>
+      </div>
+                </details>
+            </div>
+        </div>
+
+        <div class="terms-text">
+     
+				
+<div id="A"></div>
+<h2>Limitation of Liability</h2>
+
+
+<p>1. Thriven provides information, tutorials and resources for general purposes only.</p>
+<p>2. We make no representations or warranties of any kind, express or implied, about the accuracy, completeness or reliability of the information.</p>
+<p>3. We disclaim all liability for any losses or damages arising from the use of our website, including, but not limited to:</p>
+  <ul>
+      <li>Damage to hardware or software</li>
+    <li>Loss of data or profits</li>
+    <li>Consequential or incidental damages</li>
+</ul>
+<div id="B"></div>
+<h2>Intellectual Property</h2>
+
+<p>1. All content on Thriven is copyrighted and owned by Thriven.</p>
+<p>2. You may not reproduce, distribute or modify our content without prior written permission.</p>
+<p>3. Trademarks, logos and brand names are property of their respective owners.</p>
+<div id="C"></div>
+<h2>AI-Generated Content</h2>
+
+<p>1. Some content on our website may be generated using artificial intelligence (AI).</p>
+<p>2. AI-generated content is for informational purposes only and should not be considered professional advice.</p>
+<p>3. We disclaim all liability for any errors, inaccuracies or omissions in AI-generated content.</p>
+<div id="D"></div>
+<h2>App Development and Microcomputing</h2>
+
+<p>1. Our tutorials and resources are provided for educational purposes only.</p>
+<p>2. We are not responsible for any damage or issues caused by implementing our code or projects.</p>
+<p>3. You assume all risks when working with electronics and microcomputing projects.</p>
+<div id="E"></div>
+<h2>Website Use</h2>
+
+<p>1. You agree to use our website for lawful purposes only.</p>
+<p>2. You must not upload, post or share malicious or harmful content.</p>
+<p>3. We reserve the right to modify or remove any content at our discretion.</p>
+<div id="F"></div>
+<h2>Governing Law</h2>
+
+<p>This disclaimer shall be governed by and construed in accordance with the laws of [Your Country/State]. Any disputes arising from this disclaimer shall be resolved through [Dispute Resolution Process].</p>
+<div id="G"></div>
+<h2>Changes to Disclaimer</h2>
+
+<p>We reserve the right to update this disclaimer at any time. Changes will be effective immediately upon posting.</p>
+<div id="H"></div>
+<h2>Contact</h2>
+
+<p>If you have any questions or concerns about this disclaimer, please contact us below.</p>
+
+
+		
+
+
+	
+		<br>
+
+	
+	</div>
+         </div>
+    </div>
+    <!-- CTA Section -->
+<!-- CTA Section -->
+<section class="cta-section">
+  <div class="container text-center">
+    <h2 class="cta-title">Need Help or More Information?</h2>
+    <p class="mb-4">We're here to assist you with any questions or concerns.</p>
+    <a href="/contact_us.html" class="btn btn-cta"><i class="fas fa-comments"></i> Contact Us</a>
+  </div>
+</section>
+
+    </section>
+<!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="mb-0">
+                    <h5 class="footer-title">Thriven</h5>
+                    <p class="Abtext mb-0">
+                 Information and resources are provided without warranties or liabilities. Use at your own risk and comply with copyright and lawful usage.
+                        </p>
+                    <div class="d-flex">
+                       <a href="https://www.facebook.com/profile.php?id=61575893152201&mibextid=ZbWKwL" class="social-icon me-2">
+  <i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://x.com/thrivencloud?t=luY0lAYKXzt26erDJUTn0A&s=09" class="social-icon me-2">
+  
+  <i class="fab fa-x-twitter"></i>
+</a>
+
+<a href="https://www.instagram.com/thriven.cloud/profilecard/?igsh=MWVzanI3Z2YwODEyeQ==" class="social-icon me-2">
+  <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/thriven-cloud-cs-988995362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon me-2">
+  <i class="fab fa-linkedin-in"></i>
+</a>   
+                    
+                            </div>
+                </div>
+                <section class="ftr">
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/about_us.html" class="footer-link">About Us</a></li>
+                        <li><a href="/contact_us.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="/community.html" class="footer-link">Community</a></li>
+                        <li><a href="/careers.html" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/terms_of_service.html" class="footer-link">Terms of Service</a></li>
+                        <li><a href="/privacy_policy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="/disclaimer.html" class="footer-link">Disclaimer</a></li>
+                        <!--<li><a href="#" class="footer-link">Cookie Policy</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Pricing</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="footer-link">Free Tier</a></li>
+                        <li><a href="/exclusive.html" class="footer-link">Exclusive</a></li>
+                        <li><a href="/enterprise.html" class="footer-link">Enterprise</a></li>
+                        <!--<li><a href="#" class="footer-link">Compare Plans</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Funding</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/funding.html" class="footer-link">Request Funding</a></li>
+                        <li><a href="/donate.html" class="footer-link">Donate</a></li>
+                        <li><a href="/partnership.html" class="footer-link">Partnership</a></li>
+                        
+                        <!--<li><a href="#" class="footer-link">Grants</a></li>-->
+                    </ul>
+                </div>
+            </div>
+             </section>
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2024 Thriven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+   
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Scroll Theme Functionality
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Mobile Menu Toggle
+        document.querySelector('.navbar-toggler').addEventListener('click', function() {
+            const icon = this.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+            this.blur();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            if (window.innerWidth < 992 && !event.target.closest('.navbar-collapse') && 
+                !event.target.closest('.navbar-toggler') && navbarCollapse.classList.contains('show')) {
+                new bootstrap.Collapse(navbarCollapse).hide();
+                navbarToggler.querySelector('i').classList.replace('fa-times', 'fa-bars');
+            }
+        });
+        document.querySelector('.section-title').addEventListener('click', function() {
+  var icon = document.getElementById('toggle-icon');
+  icon.classList.toggle('fa-chevron-down');
+  icon.classList.toggle('fa-chevron-up');
+});
+    </script>
+</body>
+</html>

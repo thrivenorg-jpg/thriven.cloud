@@ -1,0 +1,1251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Account | Thriven</title>
+       <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome CDN -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <!--AOS Animation-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+    <!-- Bootstrap 5.3 CDN (put in <head>) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+   <script 
+  src="https://www.paypal.com/sdk/js?client-id=BAAvbOQ7_8cQOcsQEo2set2biSXdNuMysz3q-Y2pEhZFWv8KGUdLgYokpqztoGrQ-FNW63hrBV6cDseMYg&components=hosted-buttons&disable-funding=venmo&currency=USD">
+</script>
+     <style>
+        :root {
+        
+            --primary-color: #3a0ca3;
+            --secondary-color: #4361ee;
+            --accent-color: #4cc9f0;
+            --light-color: #f8f9fa;
+            --dark-color: #212529;
+            --gold-color: #ffd166;
+            --light-blue: #e7f1ff;
+            --txt-color: #293056;
+            --success-color: #06d6a0;
+            --warning-color: #ffd166;
+            --danger-color: #ef476f;
+               --light: #f8f9fa;
+                   --primary-blue: #5236FA;
+                   --dark-blue: #052c65;
+        }
+      
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #e7f1ff 100%);
+            min-height: 100vh;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--txt-color);
+        }
+        
+        
+ .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            /*position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;*/
+            width: 100vw;
+            //z-index: 1030;
+            transition: all 0.3s ease;
+            
+        }
+        
+        .navbar > .container {
+            max-width: 100%;
+            padding-right: 15px;
+            padding-left: 15px;
+            margin-right: auto;
+            margin-left: auto;
+            box-shadow: none;
+            
+        }
+        
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        /*.navbar-brand {
+            font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ letter-spacing: 10px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+           // letter-spacing: -0.5px;
+            margin-right: 1rem;
+        }*/
+            .navbar-brand {
+            /*font-family: 'Montserrat', sans-serif;
+            font-weight: 700;*/
+            font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ letter-spacing: 10px;
+            color: var(--primary-blue);
+            font-size: 1.5rem;
+           // letter-spacing: -0.5px;
+            margin-right: 1rem;
+        }
+        .lnbtn{
+color: var(--primary-color);
+padding: 12px 28px;
+            //font-weight: 500;
+}
+        .nav-link {
+            color: var(--dark-color);
+            font-weight: 500;
+            margin: 0 0.5rem;
+            position: relative;
+            padding: 8px 0;
+            white-space: nowrap;
+             transition: all 0.3s ease;
+            //display: flex;
+            //justify-content: space-between;
+        }
+      
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            
+            /*background-color: var(--primary-color);*/
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after,
+        .nav-link.active:after {
+            //width: 100%;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background-color: white;
+                padding: 20px;
+                margin-left: -15px;
+                margin-right: -15px;
+                width: calc(100% + 30px);
+                height: calc(100vh - 56px) !important;
+                overflow-y: auto;
+               
+                border-radius: 0 0 10px 10px;
+                border-top:1px solid #f8f8f8;
+                box-shadow: none;/*0 5px 15px rgba(0, 0, 0, 0.1);*/
+                margin-top: 15px;
+            }
+            
+            .nav-item {
+                //margin: 5px 0;
+            }
+            .da{
+            margin: 5px 0;
+            }
+            .nav-link {
+                margin: 0;
+                white-space: normal;
+            }
+            }
+            @media (min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+  .navbar-nav .btn {
+    margin-top: 0;
+  }
+}
+.navbar-toggler {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+            padding: 5rem 0 !important;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+            opacity: 0.3;
+        }
+        
+        .hero-title {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-subtitle {
+            font-weight: 300;
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        /* Tabs */
+        .nav-tabs {
+            border-bottom: 2px solid rgba(58, 12, 163, 0.1);
+            margin-bottom: 2rem;
+        }
+        
+        .nav-tabs .nav-link {
+            color: var(--txt-color);
+            font-weight: 600;
+            border: none;
+            padding: 1rem 1.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-tabs .nav-link:hover {
+            border: none;
+            background-color: rgba(67, 97, 238, 0.1);
+        }
+        
+        .nav-tabs .nav-link.active {
+            color: var(--primary-color);
+            background-color: transparent;
+            border-bottom: 3px solid var(--primary-color);
+        }
+        
+        /* Cards */
+        .card {
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border: none;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            //margin-bottom: 1.5rem;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+        
+        .card-header {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+           border-radius: 12px 12px 0 0 !important;
+            padding: 1rem 1.5rem;
+            font-weight: 600;
+        }
+        .card-footer {
+           border-radius:0 0 12px 12px !important;
+            padding: 1rem 1.5rem;
+            font-weight: 600;
+        }  
+        /* Badges */
+        .status-badge {
+            font-size: 0.85rem;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+        
+        .verified-badge {
+            background-color: var(--success-color);
+            color: white;
+        }
+        
+        .pending-badge {
+            background-color: var(--warning-color);
+            color: var(--dark-color);
+        }
+        
+        /* Buttons */
+        .btn-primary {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            border: none;
+            border-radius: 8px;
+            padding: 0.6rem 1.5rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(58, 12, 163, 0.3);
+        }
+        
+        .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            border-radius: 8px;
+            font-weight: 600;
+        }
+        
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        
+        
+        .hero-section h1 {
+            font-weight: 700;
+            margin-bottom: 1rem;
+        }
+           .sec{
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            border-radius: 16px;
+            padding: 3rem;
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        /* Section Titles */
+        .section-title {
+            color: var(--primary-color);
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            text-align: center;
+        }
+        
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90px;
+            height: 5px;
+            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+            border-radius: 15px;
+        }
+        
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 0;
+        }
+        
+        .feature-card {
+            background: white;
+            border-radius: 12px;
+            padding: 2rem;
+            text-align: center;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        
+        /* Project Cards */
+        .project-card {
+            height: 100%;
+        }
+        
+        .project-card .card-body {
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .project-card .card-footer {
+            margin-top: auto;
+        }
+        
+        .tag {
+            display: inline-block;
+            background: rgba(67, 97, 238, 0.1);
+            color: var(--primary-color);
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+           // margin-bottom: 0.5rem;
+            font-weight: 500;
+        }
+        .project-type-badge{
+       background: transparent;// rgba(67, 97, 238, 0.1);
+         color: black  !important;
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            margin-right: 0.5rem;
+           // margin-bottom: 0.5rem;
+            font-weight: 500;
+            border: 1px dashed var(--primary-color);
+        }
+        .ptyp{
+          padding: 0.3rem 0.8rem !important;
+            border-radius: 50px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        /* Admin Panel */
+        .admin-panel {
+            background: white;
+            border-radius: 12px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            margin-bottom: 2rem;
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .hero-section {
+                padding: 2rem 1rem;
+            }
+            
+            .nav-tabs .nav-link {
+                padding: 0.75rem 1rem;
+                font-size: 0.9rem;
+            }
+        }
+        
+        /* Loading Animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease forwards;
+        }
+        
+        /* Custom Toggle for Description */
+        .toggle-desc {
+            color: var(--primary-color);
+            cursor: pointer;
+            font-weight: 600;
+            display: inline-block;
+            //margin-top: 0.5rem;
+        }
+        
+        /* Status Indicators */
+        .status-indicator {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-weight: 600;
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            font-size: 0.85rem;
+        }
+        
+        .status-not-started {
+            background-color: #e9ecef;
+            color: #6c757d;
+        }
+        
+        .status-live {
+            background-color: rgba(6, 214, 160, 0.2);
+            color: var(--success-color);
+        }
+        
+        .status-completed {
+            background-color: rgba(67, 97, 238, 0.2);
+            color: var(--secondary-color);
+        }
+        .vmr{
+         border-radius: 50px;
+        }
+        
+        /* New Verification Status Section Styles */
+        .verification-section {
+            background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+            border-radius: 16px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 1px solid rgba(67, 97, 238, 0.1);
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .verification-section:hover {
+            box-shadow: 0 15px 50px rgba(0, 0, 0, 0.12);
+            transform: translateY(-3px);
+        }
+        
+        .verification-icon {
+            width: 80px;
+            height: 80px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            margin: 0 auto 1.5rem;
+            font-size: 2rem;
+        }
+        
+        .verification-icon.verified {
+            background: linear-gradient(135deg, rgba(6, 214, 160, 0.15) 0%, rgba(6, 214, 160, 0.05) 100%);
+            color: var(--success-color);
+        }
+        
+        .verification-icon.pending {
+            background: linear-gradient(135deg, rgba(255, 209, 102, 0.15) 0%, rgba(255, 209, 102, 0.05) 100%);
+            color: var(--warning-color);
+        }
+        
+        .verification-icon.unverified {
+            background: linear-gradient(135deg, rgba(239, 71, 111, 0.15) 0%, rgba(239, 71, 111, 0.05) 100%);
+            color: var(--danger-color);
+        }
+        
+        .verification-badge {
+            font-size: 0.9rem;
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        
+        .verification-badge.verified {
+            background-color: var(--success-color);
+            color: white;
+        }
+        
+        .verification-badge.pending {
+            background-color: var(--warning-color);
+            color: var(--dark-color);
+        }
+        
+        .verification-badge.unverified {
+            background-color: #e9ecef;
+            color: #6c757d;
+        }
+        
+        .verification-details {
+            background: rgba(67, 97, 238, 0.03);
+            border-radius: 12px;
+            padding: 1.5rem;
+            margin-top: 1.5rem;
+            border-left: 4px solid var(--secondary-color);
+        }
+        
+        /* Enhanced responsiveness for large screens */
+        @media (min-width: 1400px) {
+            .container {
+                max-width: 1320px;
+            }
+            
+            .verification-section {
+                padding: 3rem;
+            }
+            
+            .features-grid {
+                grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+                gap: 2rem;
+            }
+        }
+        
+        @media (min-width: 1200px) and (max-width: 1399px) {
+            .container {
+                max-width: 1140px;
+            }
+        }
+        
+        .custom-btn {
+background:  #e7f1ff;
+            border: none;
+            border-radius: 50px;
+            padding: 10px;
+            font-size: 15px;
+            font-weight: 500;
+            color: midnightBlue;//var(--dark-blue);
+            //display: inline-flex;
+            ///align-items: center;
+            //gap: 6px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+}
+
+.custom-btn i {
+  font-size: 0.95rem;
+}
+
+.custom-btn:hover {
+  transform: translateY(-2px);  /* Slight lift */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1); /* Soft hover shadow */
+}
+.billing-btn{
+
+//background:  #e7f1ff;
+background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+          color: #fff;  
+}
+
+  .btn-outline-primary {
+            color: var(--primary-blue);
+            border-color: var(--primary-blue);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-blue);
+            color: white;
+            
+        }
+      .ack {
+  padding: 1rem 1.25rem;  
+  background: #fff;     
+  border-radius: 0.5rem;   
+  opacity:1.0;
+  
+}
+
+ 
+.ack p {
+  margin-bottom: 0;        
+}
+ 
+.payment-badge {
+  border: 1px solid #ddd;
+  border-radius: 0.75rem;
+  padding: 0.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 80px;  /* same width for all badges */
+  height: 50px; /* same height for all badges */
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.payment-badge img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.payment-badge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+/* Default: small screens */
+#paypal-container-TFH9GAHT2DNQ4,
+#paypal-container-TFH9GAHT2DNQ4 > div {
+    margin: 0 auto !important; 
+    float: none !important;     
+    display: block !important;
+    text-align: center !important;
+    width: auto !important; 
+}
+
+/* Large screens: 992px and above (Bootstrap lg) */
+@media (min-width: 992px) {
+    #paypal-container-TFH9GAHT2DNQ4,
+    #paypal-container-TFH9GAHT2DNQ4 > div {
+        display: table !important;
+        width: auto !important;
+        text-align: left !important;
+    }
+
+    #paypal-container-TFH9GAHT2DNQ4 > div {
+        display: table-cell !important;
+        vertical-align: middle !important;
+    }
+}
+
+.payment-note {
+  text-align: left;
+}
+
+@media (min-width: 992px) {
+  .payment-note {
+    text-align: center;
+  }
+}
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">Thriven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item da">
+                        <a class="nav-link active" href="/">
+                            <i class="fas fa-home d-lg-none me-2"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown  da">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-tag d-lg-none me-2"></i>Pricing
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/"><i class="fas fa-free-code-camp me-2"></i>Free Tier</a></li>
+                            <li><a class="dropdown-item" href="/exclusive.html"><i class="fas fa-star me-2"></i>Exclusive</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/refund_policy.html"><i class="fas fa-undo me-2"></i>Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown  da">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-hand-holding-usd d-lg-none me-2"></i>Funding
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/funding.html"><i class="fas fa-comment-dollar me-2"></i>Request Funding</a></li>
+                            <li><a class="dropdown-item" href="/donate.html"><i class="fas fa-donate me-2"></i>Donate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item  da">
+                        <a class="nav-link" href="/contact_us.html">
+                            <i class="fas fa-envelope d-lg-none me-2"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item  da">
+                        <a class="nav-link" href="/about_us.html">
+                            <i class="fas fa-info-circle d-lg-none me-2"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0  da">
+                        <a class="btn btn-outline-primary" href="/login.html">
+                            <i class="fas fa-sign-in-alt d-lg-none me-2"></i>Sign In
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<!-- Hero Section -->  
+<section class="hero-section">  
+  <div class="container position-relative">  
+    <div class="row align-items-center">  <!-- Left Column: Exclusive info -->  
+  <div class="col-lg-6">  
+    <h1 class="hero-title">Exclusive Account</h1>  
+    <p class="hero-subtitle">  
+      Unlock premium features, priority support and ready-made projects designed to accelerate your development journey.   
+      Join our exclusive developer community and gain access to funding, resources and collaboration opportunities.  
+    </p>  
+  </div>  
+
+  <!-- Right Column: Disclaimer -->  
+  <div class="col-lg-6 mb-3">  
+    <div class="ack mt-0 mt-lg-0">  
+      <p class="text-muted small">  
+        The Thriven Exclusive Account is completely optional, intended for those who find value in our premium features and services.   
+        We encourage you to review and agree to our Terms of Service, Privacy Policy, and the policies of our trusted third-party payment providers before proceeding.   
+        This is a one-time payment, and we are dedicated to delivering high-quality solutions and support that empower growth and long-term success.  
+      </p>  
+    </div>  
+  </div>  
+
+</div>  
+
+<!-- Payment Button (full width below both columns) -->  
+<div class="row mt-4">  
+  <div class="col-12">  
+    <a href="#payment" class="btn btn-light btn-lg px-4 lnbtn" onclick="excPay()">  
+      <i class="fas fa-credit-card me-2"></i> Initialize Payment  
+    </a>  
+  </div>  
+</div>
+
+  </div>  
+</section>
+
+
+  
+    <!-- Rest of your existing code remains exactly the same -->
+    <!-- Main Content -->
+    <div class="container my-4">
+        <!-- Tab Navigation -->
+        <ul class="nav nav-tabs justify-content-center" id="mainTabs" role="tablist">
+  <li class="nav-item" role="presentation">
+    <button class="nav-link active" id="insights-tab" data-bs-toggle="tab" 
+      data-bs-target="#insights" type="button" role="tab" aria-controls="insights" aria-selected="true">
+      <i class="fas fa-lightbulb me-2"></i> Insights
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="projects-tab" data-bs-toggle="tab" 
+      data-bs-target="#projects" type="button" role="tab" aria-controls="projects" aria-selected="false">
+      <i class="fas fa-tasks me-2"></i> Projects
+    </button>
+  </li>
+  <li class="nav-item" role="presentation">
+    <button class="nav-link" id="account-tab" data-bs-toggle="tab" 
+      data-bs-target="#account" type="button" role="tab" aria-controls="account" aria-selected="false">
+      <i class="fas fa-user-circle me-2"></i> Account
+    </button>
+  </li>
+</ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content" id="mainTabsContent">
+            <!-- Exclusive Insights Tab -->
+            <div class="tab-pane fade show active" id="insights" role="tabpanel">
+                <!-- Hero Section -->
+                <div class="sec" id="axs">
+                    <h1 class="display-5 fw-bold">Exclusive Account</h1>
+                    <p class="lead mb-4">Unlock premium features and content designed to accelerate your development journey</p>
+                    <button class="btn btn-light btn-lg px-4" id="applyNowBtn">
+                        Apply Now <i class="fas fa-arrow-right ms-2"></i>
+                    </button>
+                    <p class="small mt-4">
+                        By continuing, you agree to our 
+                        <a href="/terms_of_service.html" style="color:#fff; text-decoration:underline;">Terms of Service</a> 
+                        ,
+                        <a href="/privacy_policy.html" style="color:#fff; text-decoration:underline;">Privacy Policy</a>
+                        and
+                        <a href="/privacy_policy.html" style="color:#fff; text-decoration:underline;">Refund Policy</a>.
+                    </p>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="features-grid">
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h3>Premium Projects</h3>
+                        <p>Ready-made premium projects with support for seamless implementation.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h3>Priority Support</h3>
+                        <p>From custom project design to launch, enjoy priority one-on-one guidance.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon"><i class="fas fa-users"></i></div>
+                        <h3>Developer Community</h3>
+                        <p>Join our exclusive network of developers, share insights, and collaborate.</p>
+                    </div>
+                    <div class="feature-card fade-in">
+                        <div class="feature-icon"><i class="fas fa-coins"></i></div>
+                        <h3>Funding & Resources</h3>
+                        <p>Access project funding opportunities and free premium learning resources.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Account Tab -->
+            <div class="tab-pane fade" id="account" role="tabpanel">
+                <!-- Application Status Section -->
+                <div class="row">
+                    <div class="col-12">
+                        <div class="d-flex justify-content-between align-items-center mb-4">
+                            <h3 class="mb-0">Your Application Status</h3>
+                            <button class="btn btn-primary" id="newApplicationBtn">
+                                <i class="fas fa-plus me-2"></i>New Application
+                            </button>
+                        </div>
+                        
+                        <div id="noApplications" class="text-center py-5 bg-light rounded d-none">
+                            <i class="fas fa-file-invoice fa-3x text-secondary mb-3"></i>
+                            <h4>No Applications Yet</h4>
+                            <p class="text-muted">You haven't submitted any applications for an exclusive account.</p>
+                            <button class="btn btn-primary mt-2" id="applyBtn">Apply Now</button>
+                        </div>
+                        
+                        <div id="applicationsList" class="row">
+                            <!-- Applications will be populated here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Admin Panel (Only for Admin) -->
+                <div class="admin-panel d-none" id="adminSection">
+                    <h3 class="mb-3"><i class="fas fa-crown text-warning me-2"></i>Admin Panel</h3>
+                    <div class="row mb-4">
+                        <div class="col-md-6">
+                            <div class="input-group">
+                                <span class="input-group-text"><i class="fas fa-search"></i></span>
+                                <input type="text" id="searchInput" class="form-control" placeholder="Search applicants...">
+                            </div>
+                        </div>
+                        <div class="col-md-6 text-end">
+                            <span class="badge bg-primary me-2">Total: <span id="totalCount">0</span></span>
+                            <span class="badge bg-success">Verified: <span id="verifiedCount">0</span></span>
+                        </div>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table table-hover">
+                            <thead>
+                                <tr>
+                                    <th>Name</th>
+                                    <th>Email</th>
+                                    <th>Contact</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="adminTableBody">
+                                <!-- Admin data will be populated here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Tab -->
+            <div class="tab-pane fade" id="projects" role="tabpanel">
+                <!-- Premium Projects Section -->
+                <h2 class="section-title">Premium Projects</h2>
+                <p class="text-center mb-4">Access ready-made, high-quality projects designed to save time and accelerate development.</p>
+
+                <div class="row" id="projectsContainer">
+                    <!-- Projects will be loaded here -->
+                </div>
+
+                <!-- Admin Project Upload Section (Only for Admin) -->
+                <div class="admin-panel d-none" id="adminProjectUpload">
+                    <h3 class="mb-3">Add New Project</h3>
+                    <form id="addProjectForm" class="row g-3">
+                        <div class="col-md-6">
+                            <input type="text" id="projectTitle" class="form-control" placeholder="Project Title" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="text" id="projectLink" class="form-control" placeholder="Project Link" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="text" id="projectType" class="form-control" placeholder="Project Type (e.g., Web, Mobile, AI)" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="date" id="projectStartDate" class="form-control" required>
+                        </div>
+                        <div class="col-md-6">
+                            <input type="text" id="projectLanguages" class="form-control" placeholder="Languages (e.g. JavaScript, Java, HTML, Python)" required>
+                        </div>
+                        <div class="col-12">
+                            <textarea id="projectDescription" class="form-control" placeholder="Project Description" rows="3" required></textarea>
+                        </div>
+                        <div class="col-12">
+                            <button type="submit" class="btn btn-primary">Add Project</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Application Modal -->
+    <div class="modal fade" id="applicationModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Exclusive Account Application</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="applicationForm">
+                        <div class="mb-3">
+                            <label for="fullName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="fullName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="contact" class="form-label">Contact Number (Optional)</label>
+                            <input type="tel" class="form-control" id="contact">
+                        </div>
+                         <div class="mb-3">
+                         <label for="projectSelect" class="form-label">Select Project</label>
+      <select id="projectSelect" class="form-select" required>
+        <option value="">-- Select a project --</option>
+        <option value="Chat App">Chat App</option>
+        <option value="E-commerce Site">E-commerce Site</option>
+        <option value="Portfolio Website">Portfolio Website</option>
+        <option value="Todo App">Todo App</option>
+      </select>
+        </div>
+                      
+                        <input type="hidden" id="applicationId">
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" id="submitApplication">Submit Application</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Billing Modal -->
+    <div class="modal fade" id="billingModal" tabindex="-1" aria-labelledby="billingModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content border-0 shadow-lg rounded-3">
+          <div class="modal-header bg-light">
+            <h5 class="modal-title fw-bold text-dark" id="billingModalLabel">
+              <i class="fas fa-wallet me-2 text-dark"></i> Billing & Settlement
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+          <div class="container">
+<div id="paypal-container-TFH9GAHT2DNQ4"></div>
+<!-- Muted acknowledgement (Bootstrap 5.3) -->
+<p class="small text-body-secondary mt-2 mb-0 payment-note" role="note" aria-live="polite">
+  By continuing, you agree to be bound by our 
+  <a href="/terms_of_service.html" target="_blank" rel="noopener noreferrer" class="link-secondary">Terms</a>
+  and 
+  <a href="/privacy_policy.html" target="_blank" rel="noopener noreferrer" class="link-secondary">Privacy Policy</a>, 
+  as well as the terms of PayPal.
+</p>
+</div>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+    
+<!-- Payment methods section -->
+<section class="py-0 mt-0">
+  <div class="container">
+    <div class="card shadow-sm border-0">
+      <div class="card-body">
+        <!-- Mobile: Stacked layout -->
+        <div class="d-flex flex-column d-sm-none gap-3 text-center">
+          <div>
+            <h5 class="mb-1">We Accept</h5>
+            <small class="text-muted">Secure payments</small>
+          </div>
+          
+          <!-- Payment Methods - Mobile -->
+          <div class="d-flex justify-content-center gap-2 flex-wrap">
+            <!-- PayPal -->
+  <div class="payment-badge" title="Pay with PayPal">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+  </div>
+
+  <!-- Visa -->
+  <div class="payment-badge" title="Pay with Visa">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
+  </div>
+
+   <!-- Mastercard -->
+  <div class="p-2 rounded-3 border payment-badge" title="Pay with Mastercard">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" 
+         width="56" height="35" alt="Mastercard" class="img-fluid">
+  </div>
+            
+          </div>
+          
+          <div>
+            <small class="text-muted d-block">Trusted, secure checkout</small>
+            <a href="#" class="btn btn-outline-primary btn-sm mt-2"onclick="excPay()">Pay now</a>
+          </div>
+        </div>
+
+        <!-- Desktop: Horizontal layout -->
+        <div class="d-none d-sm-flex align-items-center justify-content-between gap-4">
+          <div class="d-flex align-items-center gap-3">
+            <div class="me-2">
+              <h5 class="mb-0">We accept</h5>
+              <small class="text-muted d-block">Secure payments</small>
+            
+            </div>
+            
+            <!-- Payment Methods - Desktop -->
+            <div class="d-flex gap-2 align-items-center">
+              <!-- CDN Images -->
+              <div class="payment-badge" title="Pay with PayPal">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/b/b5/PayPal.svg" alt="PayPal">
+  </div>
+
+              <div class="payment-badge" title="Pay with Visa">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" alt="Visa">
+  </div>
+
+
+               <div class="p-2 rounded-3 border payment-badge" title="Pay with Mastercard">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Mastercard-logo.svg" 
+         width="56" height="35" alt="Mastercard" class="img-fluid">
+  </div>
+            
+
+              <!-- Font Awesome Icons
+              <div class="p-2 rounded-3 border payment-badge" title="Mobile Money">
+                <i class="fas fa-mobile-alt fa-lg text-primary" aria-hidden="true"></i>
+                <span class="visually-hidden">Mobile Money</span>
+              </div>
+
+              <div class="p-2 rounded-3 border payment-badge" title="Bank Transfer">
+                <i class="fas fa-university fa-lg text-success" aria-hidden="true"></i>
+                <span class="visually-hidden">Bank Transfer</span>
+              </div> -->
+            </div>
+          </div>
+
+          <div class="text-sm-end">
+            <small class="text-muted d-block">Trusted, secure checkout</small>
+            <a href="#" class="btn btn-outline-primary btn-sm mt-2" onclick="excPay()">Pay now</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+ <section class="support-section py-5 text-center">
+  <div class="container">
+    <h3 class="mb-3">Need Help?</h3>
+    <p class="text-muted mb-4">
+      Our team is here to assist you. Reach out anytime for support, questions or feedback.
+    </p>
+    <a href="mailto:thriven.org@gmail.com" class="btn btn-outline-primary px-4 py-2 rounded-pill">
+      <i class="fas fa-envelope me-2"></i> Email Support
+    </a>
+    
+  </div>
+</section>
+   <section class="contact-legal" style="
+  //background-color: #f1f3f5;
+  color: #000;//#6c757d;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  max-width: 800px;
+  margin: 0rem auto;
+  border-radius: 8px;
+">
+
+  <p>&copy; Thriven.cloud 2025 all rights reserved. Empowering innovation and growth, one solution at a time.</p>
+
+</section>
+<script>
+  paypal.HostedButtons({
+    hostedButtonId: "TFH9GAHT2DNQ4",
+  }).render("#paypal-container-TFH9GAHT2DNQ4")
+</script>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+<script>
+    // Initialize AOS
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('.navbar');
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        // Toggle menu button icon
+        document.querySelector('.navbar-toggler').addEventListener('click', function() {
+            const icon = this.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-times');
+            this.blur();
+        });
+
+        // Close mobile menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const navbarCollapse = document.querySelector('.navbar-collapse');
+            const navbarToggler = document.querySelector('.navbar-toggler');
+            if (window.innerWidth < 992 && 
+                !event.target.closest('.navbar-collapse') && 
+                !event.target.closest('.navbar-toggler') &&
+                navbarCollapse.classList.contains('show')) {
+                new bootstrap.Collapse(navbarCollapse).hide();
+                navbarToggler.querySelector('i').classList.replace('fa-times', 'fa-bars');
+            }
+        });
+
+        // Window resize handler
+        window.addEventListener('resize', function() {
+            if (window.innerWidth >= 992) {
+                const navbarCollapse = document.querySelector('.navbar-collapse');
+                if (navbarCollapse.classList.contains('show')) {
+                    new bootstrap.Collapse(navbarCollapse).hide();
+                }
+            }
+        });
+   
+    
+    
+    
+</script>
+<script src="config2.js"></script>
+<script src="login2.js"></script>
+<script src="authHandler.js"></script>
+<script src="userSession.js"></script>
+<script src="dashboardCore.js"></script>
+<script src="apiService.js"></script>
+<script src="dataStore.js"></script>
+<script src="uiRenderer.js"></script>
+<script src="eventBinder.js"></script>
+<script src="formValidator.js"></script>
+<script src="notificationCenter.js"></script>
+<script src="router.js"></script>
+<script src="stateManager.js"></script>
+<script src="themeSwitcher.js"></script>
+<script src="exclusive.js"> </script>
+<script src="permissionGate.js"></script>
+<script src="errorLogger.js"></script>
+<script src="analyticsTracker.js"></script>
+<script src="cacheLayer.js"></script>
+<script src="utilsHelper.js"></script>
+<script src="initApp.js"></script>
+
+     
+ 
+</body>
+</html>

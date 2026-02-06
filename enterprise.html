@@ -1,0 +1,1249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise Solutions | Thriven</title>
+      <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Boldonse&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Font Awesome CDN -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <!--AOS Animation-->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> 
+        <style>
+             :root {
+            --primary-blue: #5236FA;
+            --secondary-blue: #0b5ed7;
+            --light-blue: #e7f1ff;
+            --dark-blue: #052c65;
+            --accent-blue: #3d8bfd;
+            --dark-color: #293056;
+            --light-color: #f8f9fa;
+            --accent-color: #401DD7;
+            --primary-color: #5730F5;
+        }
+        
+              body {
+            font-family: 'Poppins', sans-serif;
+            color: #212529;
+            background-color: #f8f9fa;
+        }
+
+          .navbar {
+            background-color: white;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            padding: 15px 0;
+            /*position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;*/
+            width: 100vw;
+            //z-index: 1030;
+            transition: all 0.3s ease;
+            
+        }
+        
+        .navbar > .container {
+            max-width: 100%;
+            padding-right: 15px;
+            padding-left: 15px;
+            margin-right: auto;
+            margin-left: auto;
+            box-shadow: none;
+            
+        }
+        
+        .navbar.scrolled {
+            padding: 10px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar-brand {
+            /*font-family: 'Montserrat', sans-serif;
+            font-weight: 700;*/
+            font-family: "Boldonse", system-ui;
+  font-weight: 400;
+  font-style: normal;
+ letter-spacing: 10px;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+           // letter-spacing: -0.5px;
+            margin-right: 1rem;
+        }
+        
+        .nav-link {
+            color: var(--dark-color);
+            font-weight: 500;
+            margin: 0 0.5rem;
+            position: relative;
+            padding: 8px 0;
+            white-space: nowrap;
+             transition: all 0.3s ease;
+            //display: flex;
+            //justify-content: space-between;
+        }
+      
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 0;
+            
+            /*background-color: var(--primary-color);*/
+            transition: width 0.3s ease;
+        }
+        
+        .nav-link:hover:after,
+        .nav-link.active:after {
+            //width: 100%;
+        }
+        
+        /* Responsive Adjustments */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background-color: white;
+                padding: 20px;
+                margin-left: -15px;
+                margin-right: -15px;
+                width: calc(100% + 30px);
+                height: calc(100vh - 56px) !important;
+                overflow-y: auto;
+               
+                border-radius: 0 0 10px 10px;
+                border-top:1px solid #f8f8f8;
+                box-shadow: none;/*0 5px 15px rgba(0, 0, 0, 0.1);*/
+                margin-top: 15px;
+            }
+            
+            .nav-item {
+                margin: 5px 0;
+            }
+            
+            .nav-link {
+                margin: 0;
+                white-space: normal;
+            }
+            }
+            
+            @media (min-width: 992px) {
+  .navbar-nav {
+    align-items: center;
+  }
+  .navbar-nav .btn {
+    margin-top: 0;
+  }
+}
+.navbar-toggler {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+}
+        .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+            font-weight: 500;
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--primary-color);
+            color: white;
+            
+        }
+        
+   @media (min-width: 992px) {
+    .btn-outline-primary {
+            color: var(--primary-color);
+            border-color: var(--primary-color);
+            transition: all 0.3s ease;
+            padding: 12px 28px;
+             margin:0px 1rem;
+            font-weight: 500;
+        }
+}
+        
+        
+        
+         .btn-sec {
+           color: white;
+            background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+            
+            transition: all 0.3s ease;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+     .btn-sec:hover {
+           color: black !important;
+   background: white !important;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+
+               .hero-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+            color: white;
+            padding: 5rem 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiPjxkZWZzPjxwYXR0ZXJuIGlkPSJwYXR0ZXJuIiB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHBhdHRlcm5Vbml0cz0idXNlclNwYWNlT25Vc2UiIHBhdHRlcm5UcmFuc2Zvcm09InJvdGF0ZSg0NSkiPjxyZWN0IHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgZmlsbD0icmdiYSgyNTUsMjU1LDI1NSwwLjA1KSIvPjwvcGF0dGVybj48L2RlZnM+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0idXJsKCNwYXR0ZXJuKSIvPjwvc3ZnPg==');
+            opacity: 0.3;
+        }
+        
+        .hero-title {
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .hero-subtitle {
+            font-weight: 300;
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+      
+        
+  .display-4{
+            font-weight: 700;
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+             
+    
+        .solution-card {
+            background: white;
+            border: 1px solid rgba(82, 54, 250, 0.1);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .solution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(82, 54, 250, 0.1);
+        }
+           .solution-card {
+background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+            transition: all 0.3s ease;
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border: none;
+            height: 100%;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+  flex-direction: column;
+}
+.solution-card  h4{
+
+  color: var(--dark-blue);
+            font-weight: 700;
+            margin-bottom: 0.56rem;
+            font-size: 1.5rem;
+}
+.solution-card  p{
+color: var(--dark-blue);
+
+
+
+}
+
+
+
+
+        .integration-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .integration-list li {
+            padding: 1rem;
+            margin: 0.5rem 0;
+            background: #fff;//var(--light-blue);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            color: var(--dark-blue);
+            
+        }
+        
+          .integration-list li h5{
+         
+            font-weight: 700;
+        }
+
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 2rem;
+            justify-items: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+        }
+
+        .tech-icon {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+        }
+        
+        .footer {
+            background-color: var(--dark-color);
+            color: white;
+            padding: 80px 0 20px;
+        }
+        
+        .footer-title {
+            font-weight: 600;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+            font-size: 1.25rem;
+        }
+        
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--primary-color);
+            bottom: 0;
+            left: 0;
+        }
+        
+        .footer-link {
+            color: rgba(255, 255, 255, 0.7);
+            display: block;
+            margin-bottom: 12px;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+        
+        .footer-link:hover {
+            color: white;
+            padding-left: 5px;
+        }
+        
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            transition: all 0.3s ease;
+              text-decoration: none;
+        }
+          .social-icon a{
+           text-decoration: none;
+          }
+        .social-icon:hover {
+            background-color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 40px;
+            color: rgba(255, 255, 255, 0.5);
+            font-size: 0.9rem;
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1rem;
+            }
+            
+            .section-title {
+                font-size: 1.5rem;
+            }
+            
+             .footer {
+                padding: 50px 0 20px;
+            }
+            
+            .footer-col {
+                margin-bottom: 30px;
+            }
+        }
+        
+          .ftr{
+        display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(2, 1fr);
+  //padding:20px 0px;
+        
+        }
+        .Abtext{
+      color: rgba(255, 255, 255, 0.7);
+        }
+        @media (min-width: 900px) {
+            .ftr{
+         display: grid;
+ 
+  gap:10px 0px;
+ 
+  grid-template-columns:repeat(4, 1fr);
+  
+        
+        }
+          .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            transition: all 0.3s ease;
+              text-decoration: none;
+        }
+           
+            }
+        #gr{
+       margin-top:20px; 
+        }
+        
+        .cta-section {
+            background: transparent;//linear-gradient(135deg, var(--primary-blue) 0%, var(--dark-blue) 100%);
+           color: var(--dark-blue);
+            padding: 4rem 0;
+            border-radius: 10px;
+            margin-bottom:0;
+            //margin-top:0;
+        }
+        
+        .cta-title {
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+        }
+         .btn-cta {
+           color: #f8f8f8;//var(--primary-color);
+            border-color: var(--primary-color);
+              background-color: var(--primary-color);
+            transition: all 0.3s ease;
+            font-weight: 600;
+            padding: 0.75rem 2rem;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            border: none;
+        }
+        
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+         .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 500px;
+ //   margin-top: 20px;
+  }
+
+  .contact-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+//margin:0 5px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+  //  font-weight: bold;
+    color: var(--primary-color);
+     
+            
+    transition: background-color 0.3s ease;
+  }
+
+  .contact-link i {
+  
+    margin-right: 8px;
+      color: var(--primary-color);
+  }
+
+  .contact-link:hover {
+    background-color: #e0e0e0;
+  }
+  
+    .contact-link-two {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+//margin:0 5px;
+    background-color: transparent;
+    border-radius: 8px;
+    border:1px solid white;
+    text-decoration: none;
+    white-space: nowrap;
+  //  font-weight: bold;
+    color: white;
+    transition: background-color 0.3s ease;
+  }
+
+  .contact-link-two i {
+  
+    margin-right: 8px;
+      color: white !important;
+  }
+
+  .contact-link-two:hover {
+    background-color: #e0e0e0;
+  }
+.floating-btn {
+  /*position: fixed;
+  bottom: 60px;
+  right: 30px;
+  z-index: 1000;*/
+  border-radius: 30px;
+  background: linear-gradient(45deg, var(--primary-color), var(--primary-blue));
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 20px;
+  margin: 2rem 0;
+//  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s;
+  text-decoration: none;
+  text-align: center;
+}
+
+.floating-btn .btn-text {
+  margin-left: 10px;
+  font-size: 16px;
+  transition: all 0.3s;
+}
+.floating-btn.minimized {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+  padding: 0;
+    display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  bottom: 60px;
+  right: 30px;
+  z-index: 1000;
+}
+
+.floating-btn.minimized .btn-text {
+  opacity: 0;
+  width: 0;
+ margin-left: 0;
+}
+
+.floating-btn.minimized .btn-text1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100%;
+  
+    
+}
+
+.floating-btn:hover {
+  transform: translateY(-5px) scale(1.1);
+  color: white;
+}
+
+.floating-btn i {
+
+margin: 0;
+padding: 0;
+}
+
+#show-more-btn {
+    color: white !important;//var(--primary-blue);
+    font-weight: 500;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    padding:1rem 4rem;
+       background-color: var(--primary-color);//background: linear-gradient(135deg, var(--dark-blue) 0%, var(--primary-blue) 100%);
+          
+//width:100%;
+    border-radius: 5rem;
+    border: 2px solid  var(--light-blue);
+  //  background: transparent;
+}
+
+#show-more-btn:hover {
+    color: var(--dark-blue);
+   // background-color: var(--light-blue);
+    border-color: var(--light-blue); /* Change border color on hover */
+    transform: translateX(5px);
+}
+
+
+#show-more-btn::after {
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    margin-left: 0.5rem;
+    transition: transform 0.3s ease;
+}
+
+#show-more-btn.view-more::after {
+    content: '\f107'; /* Down arrow */
+}
+
+#show-more-btn.view-less::after {
+    content: '\f106'; /* Up arrow */
+}
+
+.chr{
+
+margin: 0;
+width: 100%;
+
+}
+  
+
+.d-flex{
+
+padding: 1.5rem 0;
+}
+  .section-title {
+            color: var(--dark-blue);
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+            text-align: center;
+        }
+   
+        .section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 90px;
+  height: 5px;
+  background: linear-gradient(90deg, #7b61ff, rgba(82, 54, 250, 0.5), #5236fa);
+  border-radius: 15px;
+  animation: changeColor 1s ease-in-out infinite;
+}
+  .sutl{
+       // background: rgba(82, 54, 250, 0.05);
+          
+        background: rgba(82, 54, 250, 0.1);
+        //opacity: 0.9;
+        }
+        .sutl1{
+   //  background: var(--light-blue);
+        background: var(--light-blue);
+           opacity: 1.9;
+        }  
+        @keyframes changeColor {
+  0% {
+    background: linear-gradient(90deg, #7b61ff, rgba(82, 54, 250, 0.5), #5236fa);
+  }
+  33% {
+    background: linear-gradient(90deg, rgba(82, 54, 250, 0.5), #5236fa, #7b61ff);
+  }
+  66% {
+    background: linear-gradient(90deg, #5236fa, #7b61ff, rgba(82, 54, 250, 0.5));
+  }
+  100% {
+    background: linear-gradient(90deg, #7b61ff, rgba(82, 54, 250, 0.5), #5236fa);
+  }
+}
+
+        
+    </style>
+</head>
+<body>
+      <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="/">Thriven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/">
+                            <i class="fas fa-home d-lg-none me-2"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-tag d-lg-none me-2"></i>Pricing
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/"><i class="fas fa-free-code-camp me-2"></i>Free Tier</a></li>
+                            <li><a class="dropdown-item" href="/exclusive.html"><i class="fas fa-star me-2"></i>Exclusive</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="/refund_policy.html"><i class="fas fa-undo me-2"></i>Refund Policy</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link " href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="fas fa-hand-holding-usd d-lg-none me-2"></i>Funding
+                            <i class="fas fa-chevron-down d-lg-none"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="/funding.html"><i class="fas fa-comment-dollar me-2"></i>Request Funding</a></li>
+                            <li><a class="dropdown-item" href="/donate.html"><i class="fas fa-donate me-2"></i>Donate</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/contact_us.html">
+                            <i class="fas fa-envelope d-lg-none me-2"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/about_us.html">
+                            <i class="fas fa-info-circle d-lg-none me-2"></i>About
+                        </a>
+                    </li>
+                    <li class="nav-item ms-lg-3 my-2 my-lg-0">
+                        <a class="btn btn-outline-primary" href="/login.html">
+                            <i class="fas fa-sign-in-alt d-lg-none me-2"></i>Sign In
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Hero Section -->
+   <section class="hero-section">
+    <div class="container position-relative">
+        <div class="row align-items-center">
+            <div class="col-lg-8">
+                <h1 class="hero-title">Enterprise-Grade Tech Solutions</h1>
+<p class="hero-subtitle">Leverage our coding expertise and electronics infrastructure to power your digital transformation</p> 
+
+
+ <div class="chr"></div>
+<div class="contact-grid">
+    <a href="#solutions" class="contact-link smooth-scroll">
+
+     <i class="fas fa-lightbulb"></i>Solutions
+  </a>
+  
+  
+  <a href="/proposal_form.html" class="contact-link-two">
+     <i class="fas fa-paper-plane"></i>Free Quote
+  </a>
+</div>
+
+            </div>
+            
+        </div>
+    </div>
+</section>
+ 
+ 
+
+
+    <!-- Core Solutions -->
+    <section class="py-5" id="solutions">
+        <div class="container">
+            <h2 class="section-title text-center mb-5"  data-aos="fade-up">Our Technical Offerings</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="solution-card">
+                        <i class="fas fa-microchip tech-icon mb-3"></i>
+                        <h4>Embedded Systems Development</h4>
+                        <p>Custom firmware and hardware solutions for IoT devices and industrial automation</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="solution-card">
+                        <i class="fas fa-robot tech-icon mb-3"></i>
+                        <h4>AI-Driven Automation</h4>
+                        <p>Machine learning integration for process optimization and predictive maintenance</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="solution-card">
+                        <i class="fas fa-shield-alt tech-icon mb-3"></i>
+                        <h4>Security Solutions</h4>
+                        <p>End-to-end encryption and secure protocol implementation for connected devices</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+  <div class="solution-card">
+    <i class="fas fa-laptop-code tech-icon mb-3"></i>
+    <h4>Web Development Solutions</h4>
+    <p>Custom web applications, responsive websites and progressive web apps built with scalability and performance in mind</p>
+  </div>
+</div>
+<div class="col-md-6 col-lg-4">
+  <div class="solution-card">
+    <i class="fas fa-mobile-alt tech-icon mb-3"></i>
+    <h4>Cross-Platform App Development</h4>
+    <p>Seamless and intuitive mobile and desktop applications built using cross-platform frameworks for maximum reach and efficiency</p>
+  </div>
+</div>
+<div class="col-md-6 col-lg-4">
+  <div class="solution-card">
+    <i class="fas fa-mobile tech-icon mb-3"></i>
+    <h4>Native App Development</h4>
+    <p>High-performance and platform-specific mobile applications built using native technologies for optimal user experience and seamless integration with device features</p>
+  </div>
+</div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+
+ 
+
+
+
+   
+ <!-- Tech Stack -->
+<section class="py-5  sutl1" id="techSection">
+  <div class="container">
+    <h3 class="text-center section-title mb-4">Supported Technologies</h3>
+    <div class="tech-stack row justify-content-center">
+      <!-- Initial tech stacks -->
+      <div class="col-md-3 text-center">
+        <i class="fab fa-raspberry-pi tech-icon"></i>
+        <div>Raspberry Pi</div>
+      </div>
+      <div class="col-md-3 text-center">
+        <i class="fab fa-python tech-icon"></i>
+        <div>Python</div>
+      </div>
+      <div class="col-md-3 text-center">
+        <i class="fas fa-bolt tech-icon"></i>
+        <div>Arduino</div>
+      </div>
+      <div class="col-md-3 text-center">
+        <i class="fab fa-aws tech-icon"></i>
+        <div>AWS IoT</div>
+      </div>
+    </div>
+    <!-- Additional tech stacks -->
+    <div class="additional-tech-stacks" style="display: none;">
+      <div class="col-md-3 text-center additional-tech">
+        <i class="fab fa-react tech-icon"></i>
+        <div>React</div>
+      </div>
+      <div class="col-md-3 text-center additional-tech">
+        <i class="fab fa-angular tech-icon"></i>
+        <div>Angular</div>
+      </div>
+      <div class="col-md-3 text-center additional-tech">
+        <i class="fab fa-vuejs tech-icon"></i>
+        <div>Vue.js</div>
+      </div>
+      <div class="col-md-3 text-center additional-tech">
+        <i class="fab fa-node-js tech-icon"></i>
+        <div>Node.js</div>
+      </div>
+      <div class="col-md-3 text-center additional-tech">
+        <i class="fab fa-swift tech-icon"></i>
+        <div>Swift</div>
+      </div>
+     
+      <div class="col-md-3 text-center additional-tech">
+  <i class="fas fa-palette tech-icon"></i>
+  <div>Jetpack Compose</div>
+</div>
+
+<div class="col-md-3 text-center additional-tech">
+  <i class="fas fa-fire tech-icon"></i>
+  <div>Firebase</div>
+</div>
+
+<div class="col-md-3 text-center additional-tech">
+  <i class="fas fa-cogs tech-icon"></i>
+  <div>Dagger Hilt</div>
+</div>
+
+      <div class="col-md-3 text-center additional-tech">
+        <i class="fab fa-react tech-icon"></i>
+        <div>React Native</div>
+      </div>
+    <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-code tech-icon"></i>             
+    <div>Django</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-rocket tech-icon"></i>
+    <div>Flask</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-brain tech-icon"></i>          
+    <div>TensorFlow</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-network-wired tech-icon"></i>
+    <div>Keras</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-chart-line tech-icon"></i>         
+    <div>Scikit-learn</div>
+  </div>
+  
+  <!-- Java Tech Stacks -->
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-coffee tech-icon"></i>
+    <div>Spring Boot</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-database tech-icon"></i>    
+    <div>Hibernate</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-stream tech-icon"></i>
+    <div>Apache Kafka</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-desktop tech-icon"></i>
+    <div>JavaFX</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+  <i class="fas fa-code tech-icon"></i>
+  <div>Javalin</div>
+</div>
+
+<div class="col-md-3 text-center additional-tech">
+  <i class="fas fa-server tech-icon"></i>
+  <div>Vert.x</div>
+</div>
+
+<div class="col-md-3 text-center additional-tech">
+  <i class="fas fa-plug tech-icon"></i>
+  <div>Micronaut</div>
+</div>
+
+  
+
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-server tech-icon"></i>    
+    <div>Laravel</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-code-branch tech-icon"></i>
+    <div>CodeIgniter</div>
+  </div>
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-cogs tech-icon" ></i>             
+    <div>Symfony</div>
+  </div>
+ 
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-shopping-cart tech-icon"></i>
+    <div>Magento</div>
+  </div>
+  
+  <!-- IoT and Hardware Tech Stacks -->
+  <div class="col-md-3 text-center additional-tech">
+    <i class="fas fa-microchip tech-icon"></i>           
+    <div>Node-RED</div>
+  </div>
+      
+      
+    </div>
+    <div class="text-center mt-4">
+      <button class="btn btn-primary" id="show-more-btn">
+  <span>Show More</span> 
+  <i class="fas fa-chevron-down"></i>
+</button>
+
+     </div>
+  </div>
+</section>
+
+
+
+
+    <!-- Integration Process -->
+    <section class="py-5  sutl">
+        <div class="container">
+            <h2 class="section-title text-center mb-5">Implementation Process</h2>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <ul class="integration-list">
+                        <li>
+                            <i class="fas fa-comment-dots"></i>
+                            <div>
+                                <h5>Needs Assessment</h5>
+                                <p>Technical consultation to identify integration points</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-project-diagram"></i>
+                            <div>
+                                <h5>System Architecture</h5>
+                                <p>Design scalable solution blueprints</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-code-branch"></i>
+                            <div>
+                                <h5>Prototype Development</h5>
+                                <p>Agile development of MVPs (Minimum Viable Products)</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-rocket"></i>
+                            <div>
+                                <h5>Full Implementation</h5>
+                                <p>Enterprise deployment & support</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- CTA Section -->
+    <section class="cta-section bg-light">
+        <div class="container text-center">
+            <h2 class="cta-title mb-4">Ready to Engineer Tomorrow?</h2>
+            <p class="mb-5">Our solutions architects are ready to discuss your technical requirements</p>
+            <a href="/proposal_form.html" class="btn btn-cta btn-lg px-5 py-3">
+            <i class="fas fa-paper-plane me-2"></i>Get a free quote today
+            </a>
+        </div>
+    </section>
+
+
+ 
+       <!-- Floating Contact Button -->
+    <a href="/proposal_form.html" class="floating-btn">
+
+   <i class="fas fa-paper-plane"></i> 
+   <span class="btn-text">Get free quote today</span>
+    </a>
+    
+
+
+
+    <!-- Footer -->
+   <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="mb-0">
+                    <h5 class="footer-title">Thriven</h5>
+                    <p class="Abtext mb-0">
+Delivering innovative solutions for timely results in embedded systems, AI, security, web and mobile app development.
+</p>
+                    <div class="d-flex">
+                       <a href="https://www.facebook.com/profile.php?id=61575893152201&mibextid=ZbWKwL" class="social-icon me-2">
+  <i class="fab fa-facebook-f"></i>
+</a>
+
+<a href="https://x.com/thrivencloud?t=luY0lAYKXzt26erDJUTn0A&s=09" class="social-icon me-2">
+  
+  <i class="fab fa-x-twitter"></i>
+</a>
+
+<a href="https://www.instagram.com/thriven.cloud/profilecard/?igsh=MWVzanI3Z2YwODEyeQ==" class="social-icon me-2">
+  <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://www.linkedin.com/in/thriven-cloud-cs-988995362?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-icon me-2">
+  <i class="fab fa-linkedin-in"></i>
+</a>   
+</div>
+                </div>
+                <section class="ftr">
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Company</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/about_us.html" class="footer-link">About Us</a></li>
+                        <li><a href="/contact_us.html" class="footer-link">Contact Us</a></li>
+                        <li><a href="/community.html" class="footer-link">Community</a></li>
+                        <li><a href="/careers.html" class="footer-link">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Legal</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/terms_of_service.html" class="footer-link">Terms of Service</a></li>
+                        <li><a href="/privacy_policy.html" class="footer-link">Privacy Policy</a></li>
+                        <li><a href="/disclaimer.html" class="footer-link">Disclaimer</a></li>
+                        <!--<li><a href="#" class="footer-link">Cookie Policy</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-5 mb-md-0">
+                    <h5 class="footer-title">Pricing</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/" class="footer-link">Free Tier</a></li>
+                        <li><a href="/exclusive.html" class="footer-link">Exclusive</a></li>
+                        <li><a href="/enterprise.html" class="footer-link">Enterprise</a></li>
+                        <!--<li><a href="#" class="footer-link">Compare Plans</a></li>-->
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Funding</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="/funding.html" class="footer-link">Request Funding</a></li>
+                        <li><a href="/donate.html" class="footer-link">Donate</a></li>
+                        <li><a href="/partnership.html" class="footer-link">Partnership</a></li>
+                        <!--<li><a href="#" class="footer-link">Grants</a></li>-->
+                    </ul>
+                </div>
+            </div>
+             </section>
+            <div class="text-center copyright">
+                <p class="mb-0">&copy; 2024 Thriven. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+     <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+
+   <script>
+  // Initialize AOS
+  AOS.init({
+    duration: 800,
+    easing: 'ease-in-out',
+    once: true
+  });
+
+  let minimizeButtonTimeout;
+
+  function minimizeButton() {
+    const floatingBtn = document.querySelector('.floating-btn');
+    floatingBtn.classList.add('minimized');
+  }
+
+  // Navbar scroll effect and floating button minimization
+  window.addEventListener('scroll', function() {
+    const navbar = document.querySelector('.navbar');
+    navbar.classList.toggle('scrolled', window.scrollY > 50);
+
+    const floatingBtn = document.querySelector('.floating-btn');
+
+    if (window.scrollY > 100) {
+      floatingBtn.classList.add('minimized');
+    } else {
+      floatingBtn.classList.remove('minimized');
+      clearTimeout(minimizeButtonTimeout);
+      minimizeButtonTimeout = setTimeout(minimizeButton, 5000);
+    }
+  });
+
+  minimizeButtonTimeout = setTimeout(minimizeButton, 5000);
+
+  // Toggle menu button icon
+  document.querySelector('.navbar-toggler').addEventListener('click', function() {
+    const icon = this.querySelector('i');
+    icon.classList.toggle('fa-bars');
+    icon.classList.toggle('fa-times');
+    this.blur();
+  });
+
+  // Close mobile menu when clicking outside
+  document.addEventListener('click', function(event) {
+    const navbarCollapse = document.querySelector('.navbar-collapse');
+    const navbarToggler = document.querySelector('.navbar-toggler');
+    if (window.innerWidth < 992 && !event.target.closest('.navbar-collapse') && !event.target.closest('.navbar-toggler') && navbarCollapse.classList.contains('show')) {
+      new bootstrap.Collapse(navbarCollapse).hide();
+      navbarToggler.querySelector('i').classList.replace('fa-times', 'fa-bars');
+    }
+  });
+
+  // Window resize handler
+  window.addEventListener('resize', function() {
+    if (window.innerWidth >= 992) {
+      const navbarCollapse = document.querySelector('.navbar-collapse');
+      if (navbarCollapse.classList.contains('show')) {
+        new bootstrap.Collapse(navbarCollapse).hide();
+      }
+    }
+  });
+  
+ 
+  var techStack = document.querySelector('.tech-stack');
+  var additionalTechStacks = document.querySelector('.additional-tech-stacks');
+  var showMoreBtn = document.getElementById('show-more-btn');
+  var isMoreShown = false;
+
+showMoreBtn.addEventListener('click', function() {
+  if (!isMoreShown) {
+    var elements = additionalTechStacks.children;
+    for (var i = 0; i < elements.length; i++) {
+      techStack.appendChild(elements[i].cloneNode(true));
+    }
+    isMoreShown = true;
+    this.innerHTML = '<span>Show Less</span> <i class="fas fa-chevron-up"></i>';
+  } else {
+    var additionalTechElements = techStack.querySelectorAll('.additional-tech');
+    additionalTechElements.forEach(function(element) {
+      techStack.removeChild(element);
+    });
+    isMoreShown = false;
+    this.innerHTML = '<span>Show More</span> <i class="fas fa-chevron-down"></i>';
+    document.getElementById('techSection').scrollIntoView({ behavior: 'smooth' });
+  }
+});
+
+</script>
+
+
+    </body>
+</html>
